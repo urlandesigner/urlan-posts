@@ -1,0 +1,10 @@
+@font-face{font-family:GSF;src:url('../../template/fonts/google-sans-flex-latin-full-normal.woff2');font-weight:1 1000}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1350px;overflow:hidden}
+.s{position:relative;width:1080px;height:1350px;background:#151219;font-family:GSF;overflow:hidden}
+.t{position:absolute;left:96px;right:96px;color:#fff;font-weight:800;font-size:124px;line-height:.94;letter-spacing:-3.5px}
+.t em{font-style:normal;color:#B98CFF}
+.k{position:absolute;left:96px;font-size:28px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:#C9A8FF}
+.card{position:absolute;left:96px;right:96px;bottom:96px;height:180px;border-radius:28px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.10);display:flex;align-items:center;padding:0 36px;gap:32px;backdrop-filter:blur(10px)}
+.card img{width:116px;height:116px;border-radius:50%;object-fit:cover}
+.card div{flex:1;color:#EADDFF;font-weight:500;font-size:34px;line-height:1.35}
+.card span{background:#fff;color:#A255FD;font-weight:700;font-size:34px;height:84px;padding:0 42px;border-radius:999px;display:flex;align-items:center}
