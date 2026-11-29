@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>3 sinais</title>
+<style>
+@font-face{font-family:GSF;src:url(fonts/google-sans-flex-latin-full-normal.woff2);font-weight:100 1000}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2);font-weight:500}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#131216}
+/* canvas tipo Figma: cinza neutro com grade de pontos */
+#stage{position:relative;width:1080px;height:1920px;font-family:GSF,sans-serif;color:#fff;overflow:hidden;
+  background:#131216 radial-gradient(circle,rgba(255,255,255,.07) 1.6px,transparent 1.8px) 0 0/36px 36px}
+.scene{position:absolute;inset:0;display:none}
+.scene.on{display:block}
+/* área segura: x 70 a 900, y 250 a 1480 */
+.kick{position:absolute;left:80px;top:300px;font-family:Inter;font-weight:500;font-size:28px;letter-spacing:5px;color:#B98CFF}
+.big{position:absolute;left:80px;width:820px;top:350px;font-weight:800;font-size:96px;line-height:.98;letter-spacing:-3px}
+.big em{font-style:normal;color:#B98CFF}
+.sub{position:absolute;left:80px;width:800px;font-weight:500;font-size:40px;line-height:1.2;color:#BDB7C8;letter-spacing:-.3px}
+
+/* tela de exemplo (UI genérica de propósito) */
+.frame{position:absolute;background:#fff;border-radius:6px;overflow:hidden;font-family:Inter;color:#111827;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 80px rgba(0,0,0,.45)}
+.flabel{position:absolute;font-family:Inter;font-weight:500;font-size:22px;color:#8F8A99}
+.nav{height:80px;border-bottom:1px solid #E5E7EB;display:flex;align-items:center;padding:0 32px;gap:16px;font-weight:500;font-size:26px}
+.logo{width:34px;height:34px;border-radius:8px;background:#6366F1}
+.nav .sp{flex:1}.nav .av{width:40px;height:40px;border-radius:50%;background:#E5E7EB}
+.body{padding:34px}
+.h1{font-weight:500;font-size:38px;margin-bottom:6px}
+.muted{color:#6B7280;font-size:23px}
+.row{display:flex;gap:16px;margin-top:22px}
+.c{flex:1;border:1px solid #E5E7EB;border-radius:14px;padding:20px}
+.c .n{font-weight:500;font-size:38px;margin-top:6px}
+.bar{height:10px;border-radius:5px;background:#E5E7EB;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:#6366F1}
+.btn{display:inline-block;background:#6366F1;color:#fff;border-radius:8px;padding:14px 24px;font-size:23px;font-weight:500}
+.li{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #F1F2F4;font-size:24px}
+.li .th{width:54px;height:54px;border-radius:8px;background:#EEF0F3}
+.li .sp{flex:1}
+
+/* anotações de revisão */
+.pin{position:absolute;width:56px;height:56px;border-radius:50% 50% 50% 4px;background:#B98CFF;color:#131216;font-weight:800;font-size:30px;display:flex;align-items:center;justify-content:center}
+.note{position:absolute;background:#1E1C23;border:1px solid #34303D;border-radius:14px;padding:16px 20px;font-family:Inter;font-weight:500;font-size:24px;line-height:1.3;color:#E9E4F2}
+.dash{position:absolute;border:3px dashed #B98CFF;border-radius:10px}
+.meas{position:absolute;border-top:3px solid #FF6B6B}
+.meas:before,.meas:after{content:"";position:absolute;top:-14px;width:3px;height:25px;background:#FF6B6B}
+.meas:before{left:0}.meas:after{right:0}
+.mlab{position:absolute;background:#FF6B6B;color:#fff;font-family:Inter;font-weight:500;font-size:22px;padding:6px 12px;border-radius:6px}
+.foot{position:absolute;left:80px;top:1440px;font-family:Inter;font-size:22px;color:#77727F}
+</style></head><body>
+<div id="stage">
+
+<!-- 1. GANCHO -->
+<section class="scene" id="s1">
+  <div class="big" style="top:300px">Pare de aprovar tela de IA sem checar <em style="white-space:nowrap">3 sinais.</em></div>
+  <div class="frame app" style="left:80px;top:780px;width:820px;height:600px"></div>
+  <div class="note" style="left:440px;top:1320px;display:flex;align-items:center;gap:16px;padding:14px 16px 14px 22px">
+    Revisão da tela <span style="background:#B98CFF;color:#131216;border-radius:10px;padding:10px 22px">Aprovar</span>
+  </div>
+  <div class="foot">Tela de exemplo criada para este vídeo</div>
+</section>
+
+<!-- 2. FONTE -->
+<section class="scene" id="s2">
+  <div class="big" style="top:300px">A Nielsen Norman Group <em>testou.</em></div>
+  <div class="note" style="left:80px;top:620px;width:820px;padding:34px 36px;border-radius:22px">
+    <div style="font-size:24px;color:#B98CFF;letter-spacing:3px">NN/G · ARTIGO · OUT 2025</div>
+    <div style="font-family:GSF;font-weight:700;font-size:50px;line-height:1.08;color:#fff;margin-top:16px">Good from Afar, But Far from Good: AI Prototyping in Real Design Contexts</div>
+    <div style="font-size:26px;color:#9C96A8;margin-top:18px">Huei-Hsin Wang e Megan Brown</div>
+  </div>
+  <div class="sub" style="top:1040px">Eles pediram telas a ferramentas de protótipo com IA e avaliaram o resultado.</div>
+</section>
+
+<!-- 3. SINAL 1 -->
+<section class="scene" id="s3">
+  <div class="kick">SINAL 1</div>
+  <div class="big">Cara de <em>qualquer app.</em></div>
+  <div class="frame app" data-nome="Finanças" style="left:80px;top:610px;width:720px;height:560px;filter:brightness(.45)"></div>
+  <div class="frame app" data-nome="Saúde" style="left:130px;top:680px;width:720px;height:560px;filter:brightness(.7)"></div>
+  <div class="frame app" data-nome="Cursos" style="left:180px;top:750px;width:720px;height:560px"></div>
+  <div class="note" style="left:80px;top:1340px;width:820px">Fonte padrão, estilo mínimo. Troca o nome e serve pra qualquer produto.</div>
+  <div class="foot" style="top:1450px">Telas de exemplo criadas para este vídeo</div>
+</section>
+
+<!-- 4. SINAL 2 -->
+<section class="scene" id="s4">
+  <div class="kick">SINAL 2</div>
+  <div class="big">Nada <em>agrupado.</em></div>
+  <div class="frame" style="left:80px;top:620px;width:820px;height:700px">
+    <div class="nav"><div class="logo"></div>Cursos<div class="sp"></div><div class="av"></div></div>
+    <div style="position:absolute;left:40px;top:110px" class="h1">Pesquisa com usuários</div>
+    <div style="position:absolute;right:40px;top:120px" class="muted">Módulo 3 de 5</div>
+    <div style="position:absolute;left:40px;top:300px;width:300px"><div class="muted">Próxima aula</div><div style="font-size:22px;margin-top:6px;font-weight:500">Roteiro de entrevista</div></div>
+    <div style="position:absolute;right:40px;top:420px;width:300px"><div class="muted">Progresso 60%</div><div class="bar"><i style="width:60%"></i></div></div>
+    <div style="position:absolute;left:40px;top:560px" class="btn">Continuar</div>
+    <div style="position:absolute;right:40px;top:580px" class="muted">Prazo: 12 dez</div>
+  </div>
+  <div class="dash" style="left:100px;top:712px;width:470px;height:84px"></div>
+  <div class="dash" style="left:555px;top:1025px;width:330px;height:85px"></div>
+  <div class="dash" style="left:105px;top:905px;width:330px;height:95px"></div>
+  <div class="note" style="left:80px;top:1350px">Curso, progresso, próxima aula e prazo são da mesma coisa. Estão espalhados.</div>
+  <div class="foot" style="top:1460px">Tela de exemplo criada para este vídeo</div>
+</section>
+
+<!-- 5. SINAL 3 -->
+<section class="scene" id="s5">
+  <div class="kick">SINAL 3</div>
+  <div class="big">Buraco no meio da <em>informação.</em></div>
+  <div class="frame" style="left:80px;top:720px;width:820px;height:600px">
+    <div class="nav"><div class="logo"></div>Aula ao vivo<div class="sp"></div><div class="av"></div></div>
+    <div class="body">
+      <div class="muted">Senha dos materiais</div>
+      <div style="font-size:28px;font-weight:500;margin-top:6px;letter-spacing:2px">ux-4821</div>
+    </div>
+    <div style="position:absolute;left:28px;bottom:36px" class="btn">Acessar materiais</div>
+  </div>
+  
+  <div style="position:absolute;left:880px;top:880px;width:3px;height:330px;background:#FF6B6B"></div>
+  <div style="position:absolute;left:868px;top:880px;width:27px;height:3px;background:#FF6B6B"></div>
+  <div style="position:absolute;left:868px;top:1208px;width:27px;height:3px;background:#FF6B6B"></div>
+  <div class="mlab" style="left:770px;top:1028px">330 px</div>
+  <div class="note" style="left:80px;top:1350px">No teste, a senha e o link pra acessar ficaram separados por um espaço grande.</div>
+  <div class="foot" style="top:1460px">Tela de exemplo criada para este vídeo</div>
+</section>
+
+<!-- 6. CORREÇÃO -->
+<section class="scene" id="s6">
+  <div class="big" style="top:300px">O pedido vago deixa a IA <em>chutar.</em></div>
+  <div class="note" style="left:80px;top:720px;width:820px;padding:30px;border-radius:24px;background:#1B1A20">
+    <div style="display:flex;gap:14px;margin-bottom:22px">
+      <div style="display:flex;align-items:center;gap:14px;background:#2A2731;border-radius:14px;padding:12px 18px 12px 12px">
+        <div style="width:64px;height:64px;border-radius:10px;background:#fff;position:relative;overflow:hidden"><i style="position:absolute;left:8px;top:8px;width:30px;height:6px;background:#D9D3E5"></i><i style="position:absolute;left:8px;top:22px;width:48px;height:26px;border:2px solid #D9D3E5;border-radius:4px"></i></div>
+        <div><div style="color:#fff">painel-aluno.fig</div><div style="font-size:20px;color:#8F8A99">Frame do Figma</div></div>
+      </div>
+    </div>
+    <div style="font-size:30px;line-height:1.4;color:#E9E4F2">Componentes: card de progresso e lista de aulas.<br>Estados: vazio, em andamento e concluído.<br><span style="color:#8F8A99">Mantenha a senha junto do link.</span></div>
+  </div>
+  <div class="sub" style="top:1220px">Anexa o Figma e descreve componentes e estados. <span style="color:#fff">Quanto mais específico, melhor.</span></div>
+</section>
+
+<!-- 7. CTA -->
+<section class="scene" id="s7">
+  <div class="big" style="top:420px">Qual dos 3 você <em>mais vê?</em></div>
+  <div style="position:absolute;left:80px;top:820px;width:820px;display:flex;flex-direction:column;gap:18px">
+    <div class="note" style="position:relative;display:flex;align-items:center;gap:22px;font-size:34px;padding:22px 24px"><span class="pin" style="position:static;flex:none">1</span>Cara de qualquer app</div>
+    <div class="note" style="position:relative;display:flex;align-items:center;gap:22px;font-size:34px;padding:22px 24px"><span class="pin" style="position:static;flex:none">2</span>Nada agrupado</div>
+    <div class="note" style="position:relative;display:flex;align-items:center;gap:22px;font-size:34px;padding:22px 24px"><span class="pin" style="position:static;flex:none">3</span>Buraco no meio da informação</div>
+  </div>
+  <div class="sub" style="top:1300px;color:#fff;font-weight:700">Comenta o número.</div>
+</section>
+</div>
+<script>
+// tela genérica de curso, reaproveitada nos slides
+const APP = n => `<div class="nav"><div class="logo"></div>${n}<div class="sp"></div><div class="av"></div></div>
+<div class="body"><div class="h1">Bem-vindo de volta</div><div class="muted">Continue de onde parou.</div>
+<div class="row"><div class="c"><div class="muted">Em andamento</div><div class="n">3</div></div>
+<div class="c"><div class="muted">Concluídos</div><div class="n">12</div></div>
+<div class="c"><div class="muted">Progresso</div><div class="bar"><i style="width:60%"></i></div></div></div>
+<div class="li"><div class="th"></div>Item de exemplo<div class="sp"></div><span class="btn">Ver</span></div>
+<div class="li"><div class="th"></div>Item de exemplo<div class="sp"></div><span class="btn">Ver</span></div></div>`;
+document.querySelectorAll('.app').forEach(f=>f.innerHTML=APP(f.dataset.nome||'Cursos'));
+window.show = n => {document.querySelectorAll('.scene').forEach(s=>s.classList.toggle('on', s.id==='s'+n));};
+show(new URLSearchParams(location.search).get('s')||1);
+window.ready = true;
+</script>
+</body></html>

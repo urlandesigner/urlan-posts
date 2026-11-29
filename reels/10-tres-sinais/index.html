@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>3 sinais</title>
+<style>
+@font-face{font-family:GSF;src:url(fonts/google-sans-flex-latin-full-normal.woff2);font-weight:100 1000}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2);font-weight:500}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#131216}
+#stage{position:relative;width:1080px;height:1920px;font-family:GSF,sans-serif;color:#fff;overflow:hidden;
+  background:#131216 radial-gradient(circle,rgba(255,255,255,.07) 1.6px,transparent 1.8px) 0 0/36px 36px}
+.scene{position:absolute;inset:0;display:none}.scene.on{display:block}
+:root{--bad:#FF7A59;--good:#B98CFF}
+/* área segura: x 60 a 960, y 250 a 1480 */
+.kick{position:absolute;left:70px;top:290px;font-family:Inter;font-weight:500;font-size:28px;letter-spacing:5px}
+.kick.bad{color:var(--bad)}.kick.good{color:var(--good)}
+.big{position:absolute;left:70px;width:880px;top:338px;font-weight:800;font-size:92px;line-height:.98;letter-spacing:-3px}
+.big em{font-style:normal;color:var(--good)}.big b{font-weight:800;color:var(--bad)}
+.sub{position:absolute;left:70px;width:860px;font-weight:500;font-size:40px;line-height:1.2;color:#BDB7C8}
+.src{position:absolute;left:70px;top:1420px;display:flex;align-items:center;gap:12px;font-family:Inter;font-weight:500;font-size:22px;color:#8F8A99}
+.src b{font-weight:500;color:#D9D3E5;background:#24222A;border:1px solid #34303D;border-radius:8px;padding:6px 12px}
+.frame{position:absolute;left:70px;top:610px;width:880px;height:740px;background:#fff;border-radius:8px;overflow:hidden;font-family:Inter;color:#111827;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 80px rgba(0,0,0,.5)}
+.nav{height:84px;border-bottom:1px solid #E5E7EB;display:flex;align-items:center;padding:0 34px;gap:16px;font-weight:500;font-size:27px}
+.logo{width:36px;height:36px;border-radius:9px;background:#6366F1}
+.nav .sp{flex:1}.nav .av{width:42px;height:42px;border-radius:50%;background:#E5E7EB}
+.body{padding:36px}
+.h1{font-weight:500;font-size:40px;margin-bottom:6px}
+.muted{color:#6B7280;font-size:24px}
+.row{display:flex;gap:18px;margin-top:26px}
+.c{flex:1;border:1px solid #E5E7EB;border-radius:14px;padding:22px}
+.c .n{font-weight:500;font-size:40px;margin-top:6px}
+.bar{height:12px;border-radius:6px;background:#E5E7EB;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:#6366F1}
+.btn{display:inline-block;background:#6366F1;color:#fff;border-radius:9px;padding:15px 26px;font-size:24px;font-weight:500}
+.li{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #F1F2F4;font-size:25px}
+.li .th{width:58px;height:58px;border-radius:9px;background:#EEF0F3}.li .sp{flex:1}
+.fix{background:#F6F1E9;color:#1F1B16;font-family:Inter}
+.fix .nav{border-color:#E6DED1;font-family:GSF;font-weight:800;font-size:30px;letter-spacing:-.5px}
+.fix .logo{background:#1F1B16;border-radius:50%}
+.fix .h1{font-family:GSF;font-weight:800;font-size:52px;letter-spacing:-1.5px;line-height:1}
+.fix .muted{color:#7A7064}
+.fix .btn{background:#1F1B16;border-radius:999px}
+.fix .bar{background:#E6DED1}.fix .bar i{background:#D9502B}
+.thumb{border-radius:16px;background:#D9502B;position:relative;overflow:hidden}
+.thumb:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 14px,transparent 14px 28px)}
+.thumb i{position:absolute;right:-30px;bottom:-30px;width:150px;height:150px;border-radius:50%;background:#F2B544}
+.cm{position:absolute;display:flex;gap:16px;align-items:flex-start;background:#fff;color:#1A1820;border-radius:22px 22px 22px 6px;padding:18px 22px 18px 18px;font-family:Inter;box-shadow:0 16px 40px rgba(0,0,0,.35);max-width:620px}
+.cm img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--bad)}
+.cm.good img{border-color:var(--good)}
+.cm .who{font-weight:500;font-size:21px;color:#8A8494}
+.cm .tx{font-weight:500;font-size:28px;line-height:1.28;margin-top:2px}
+.cm .tag{display:inline-block;font-size:18px;font-weight:500;color:#fff;background:var(--bad);border-radius:6px;padding:3px 9px;margin-left:8px;vertical-align:2px}
+.cm.good .tag{background:#7B4FD6}
+.dash{position:absolute;border:4px dashed var(--bad);border-radius:12px}
+.dash.good{border-style:solid;border-color:var(--good)}
+.vm{position:absolute;width:4px}
+.vm:before,.vm:after{content:"";position:absolute;left:-12px;width:28px;height:4px;background:inherit}
+.vm:before{top:0}.vm:after{bottom:0}
+.mlab{position:absolute;color:#fff;font-family:Inter;font-weight:500;font-size:24px;padding:6px 12px;border-radius:7px}
+.cursor{position:absolute;width:64px;height:64px}
+.scene{display:block;opacity:0}
+.frame{transform-origin:50% 40%}
+.pill{background:#1E1C23;border:1px solid #34303D;border-radius:999px;padding:16px 26px}
+.pill b{color:var(--bad);font-weight:500;margin-right:6px}
+</style></head><body>
+<div id="stage">
+
+<section class="scene" id="s1">
+  <div class="big" data-out="4.0" style="top:290px">Pare de aprovar tela de IA sem checar <em style="white-space:nowrap">3 sinais.</em></div>
+  <div class="big" data-t="4.1" style="top:290px">A Nielsen Norman Group testou <em>protótipos de IA.</em></div>
+  <div class="frame app" style="top:700px;height:640px"></div>
+  <div style="position:absolute;left:560px;top:1200px;background:#1E1C23;border:1px solid #34303D;border-radius:18px;padding:14px 14px 14px 24px;display:flex;align-items:center;gap:18px;font-family:Inter;font-weight:500;font-size:28px;color:#E9E4F2;box-shadow:0 20px 50px rgba(0,0,0,.5)">
+    Revisão <span style="background:#B98CFF;color:#131216;border-radius:12px;padding:12px 26px">Aprovar</span></div>
+  <svg class="cursor" id="cur" style="left:812px;top:1244px" viewBox="0 0 24 24"><path d="M3 2l7 19 2.6-7.4L20 11z" fill="#fff" stroke="#131216" stroke-width="1.4" stroke-linejoin="round"/></svg>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="kick bad">SINAL 1</div>
+  <div class="big">Cara de <b>qualquer app.</b></div>
+  <div class="frame app"></div>
+  <div class="cm" data-t="10.6" style="left:300px;top:1110px"><img src="avatar-hd.webp"><div><div class="who">@urlan.design <span class="tag">problema</span></div><div class="tx">Fonte padrão, estilo mínimo. Troca o nome e serve pra qualquer produto.</div></div></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="kick good">CORRIGIDO</div>
+  <div class="big">Com <em>cara de produto.</em></div>
+  <div class="frame fix">
+    <div class="nav"><div class="logo"></div>trilha<div class="sp"></div><div class="av" style="background:#E6DED1"></div></div>
+    <div class="body">
+      <div class="muted">Oi, Ana. Faltam 2 aulas pro módulo 3.</div>
+      <div style="display:flex;gap:26px;margin-top:24px">
+        <div class="thumb" style="width:230px;height:230px;flex:none"><i></i></div>
+        <div style="flex:1"><div class="h1">Pesquisa com usuários</div>
+          <div class="muted" style="margin-top:14px">Próxima: Roteiro de entrevista</div>
+          <div class="bar" style="margin-top:22px"><i style="width:60%"></i></div>
+          <div style="margin-top:26px" class="btn">Continuar aula</div></div>
+      </div>
+      <div class="li" style="border-color:#E6DED1;margin-top:28px"><div class="th" style="background:#2E6B5E;border-radius:50%"></div>Design de formulários<div class="sp"></div><span class="muted">40%</span></div>
+      <div class="li" style="border-color:#E6DED1"><div class="th" style="background:#F2B544;border-radius:50%"></div>Escrita para interfaces<div class="sp"></div><span class="muted">Concluído</span></div>
+    </div>
+  </div>
+  <div class="cm good" data-r="0.35" style="left:440px;top:1210px"><img src="avatar-hd.webp"><div><div class="who">@urlan.design <span class="tag">resolvido</span></div><div class="tx">Tipo, cor e conteúdo da marca.</div></div></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s4">
+  <div class="kick bad">SINAL 2</div>
+  <div class="big"><b>Nada</b> agrupado.</div>
+  <div class="frame">
+    <div class="nav"><div class="logo"></div>Cursos<div class="sp"></div><div class="av"></div></div>
+    <div style="position:absolute;left:40px;top:124px" class="h1">Pesquisa com usuários</div>
+    <div style="position:absolute;right:40px;top:136px" class="muted">Módulo 3 de 5</div>
+    <div style="position:absolute;left:40px;top:330px;width:330px"><div class="muted">Próxima aula</div><div style="font-size:27px;margin-top:6px;font-weight:500">Roteiro de entrevista</div></div>
+    <div style="position:absolute;right:40px;top:460px;width:330px"><div class="muted">Progresso 60%</div><div class="bar"><i style="width:60%"></i></div></div>
+    <div style="position:absolute;left:40px;top:620px" class="btn">Continuar</div>
+    <div style="position:absolute;right:40px;top:636px" class="muted">Prazo: 12 dez</div>
+  </div>
+  <div class="dash" data-t="16.6" style="left:92px;top:722px;width:530px;height:76px"></div>
+  <div class="dash" data-t="16.8" style="left:92px;top:928px;width:356px;height:96px"></div>
+  <div class="dash" data-t="17.0" style="left:572px;top:1058px;width:368px;height:82px"></div>
+  <div class="cm" data-t="17.3" style="left:70px;top:1150px"><img src="avatar-hd.webp"><div><div class="who">@urlan.design <span class="tag">problema</span></div><div class="tx">Curso, progresso, próxima aula e prazo são da mesma coisa. Estão soltos.</div></div></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s5">
+  <div class="kick good">CORRIGIDO</div>
+  <div class="big">Tudo do curso <em>num lugar só.</em></div>
+  <div class="frame">
+    <div class="nav"><div class="logo"></div>Cursos<div class="sp"></div><div class="av"></div></div>
+    <div class="body">
+      <div style="border:1px solid #E5E7EB;border-radius:18px;padding:30px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline"><div class="h1">Pesquisa com usuários</div><div class="muted">Módulo 3 de 5</div></div>
+        <div style="display:flex;justify-content:space-between;margin-top:22px" class="muted"><span>Progresso 60%</span><span>Prazo: 12 dez</span></div>
+        <div class="bar"><i style="width:60%"></i></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:30px">
+          <div><div class="muted">Próxima aula</div><div style="font-size:27px;margin-top:6px;font-weight:500">Roteiro de entrevista</div></div>
+          <div class="btn">Continuar</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="dash good" data-r="0.2" style="left:100px;top:724px;width:820px;height:372px"></div>
+  <div class="cm good" data-r="0.45" style="left:330px;top:1160px"><img src="avatar-hd.webp"><div><div class="who">@urlan.design <span class="tag">resolvido</span></div><div class="tx">Um card só. Dá pra entender num olhar.</div></div></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s6">
+  <div class="kick bad">SINAL 3</div>
+  <div class="big"><b>Buraco</b> no meio da informação.</div>
+  <div class="frame" style="top:700px;height:650px">
+    <div class="nav"><div class="logo"></div>Aula ao vivo<div class="sp"></div><div class="av"></div></div>
+    <div class="body"><div class="muted">Senha dos materiais</div><div style="font-size:36px;font-weight:500;margin-top:8px;letter-spacing:3px">ux-4821</div></div>
+    <div style="position:absolute;left:36px;bottom:40px" class="btn">Acessar materiais</div>
+  </div>
+  <div class="vm grow" data-t="21.4" style="left:420px;top:910px;height:320px;background:var(--bad)"></div>
+  <div class="mlab" data-t="21.9" style="left:440px;top:1050px;background:var(--bad)">380 px</div>
+  <div class="cm" data-t="24.3" style="left:470px;top:1110px;max-width:470px"><img src="avatar-hd.webp"><div><div class="who">@urlan.design <span class="tag">problema</span></div><div class="tx">A senha longe do link que usa ela.</div></div></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s7">
+  <div class="kick good">CORRIGIDO</div>
+  <div class="big">Junto do que <em>usa ela.</em></div>
+  <div class="frame" style="top:700px;height:650px">
+    <div class="nav"><div class="logo"></div>Aula ao vivo<div class="sp"></div><div class="av"></div></div>
+    <div class="body">
+      <div style="border:1px solid #E5E7EB;border-radius:18px;padding:30px">
+        <div class="muted">Senha dos materiais</div>
+        <div style="display:flex;align-items:center;gap:16px;margin-top:8px"><span style="font-size:36px;font-weight:500;letter-spacing:3px">ux-4821</span><span style="font-size:22px;color:#6366F1;font-weight:500;border:1px solid #C7CAF5;border-radius:8px;padding:6px 12px">Copiar</span></div>
+        <div class="btn" style="margin-top:22px">Acessar materiais</div>
+      </div>
+    </div>
+  </div>
+  <div class="cm good" data-r="0.35" style="left:400px;top:1150px"><img src="avatar-hd.webp"><div><div class="who">@urlan.design <span class="tag">resolvido</span></div><div class="tx">Copia e acessa, sem procurar.</div></div></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b> Tela de exemplo criada para este vídeo</div>
+</section>
+
+<section class="scene" id="s8">
+  <div class="big" style="top:290px">Pedido vago, <em>IA chuta.</em></div>
+  <div style="position:absolute;left:70px;top:620px;width:880px;background:#1B1A20;border:1px solid #34303D;border-radius:28px;padding:34px;font-family:Inter;box-shadow:0 30px 80px rgba(0,0,0,.5)">
+    <div data-t="29.0" style="display:inline-flex;align-items:center;gap:16px;background:#2A2731;border-radius:16px;padding:14px 22px 14px 14px">
+      <div style="width:86px;height:86px;border-radius:12px;background:#F6F1E9;position:relative;overflow:hidden"><i style="position:absolute;left:10px;top:10px;width:40px;height:8px;border-radius:4px;background:#1F1B16"></i><i style="position:absolute;left:10px;top:28px;width:30px;height:30px;border-radius:6px;background:#D9502B"></i><i style="position:absolute;left:46px;top:30px;width:30px;height:6px;background:#CFC5B6"></i><i style="position:absolute;left:46px;top:42px;width:24px;height:6px;background:#CFC5B6"></i></div>
+      <div><div style="color:#fff;font-weight:500;font-size:28px">painel-aluno.fig</div><div style="font-size:22px;color:#8F8A99">Frame do Figma anexado</div></div>
+    </div>
+    <div style="font-size:34px;line-height:1.45;color:#E9E4F2;margin-top:28px;font-weight:500"><span data-t="30.0" style="display:block">Componentes: card do curso e lista de aulas.</span><span data-t="31.2" style="display:block">Estados: vazio, em andamento e concluído.</span><span data-t="32.0" style="display:block">Senha sempre junto do link.</span></div>
+    <div style="display:flex;justify-content:flex-end;margin-top:20px"><span style="width:64px;height:64px;border-radius:50%;background:#B98CFF;display:flex;align-items:center;justify-content:center"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" stroke="#131216" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+  </div>
+  <div class="sub" data-t="33.0" style="top:1170px">Anexa o Figma e descreve componentes e estados. <span style="color:#fff">Quanto mais específico, melhor.</span></div>
+  <div class="src"><b>Fonte: Nielsen Norman Group</b></div>
+</section>
+
+<section class="scene" id="s9">
+  <div class="frame app" style="left:60px;top:270px;width:560px;height:600px;transform:rotate(-5deg);filter:brightness(.4)"></div>
+  <div class="frame fix" id="fix2" style="left:440px;top:300px;width:560px;height:600px;transform:rotate(4deg);filter:brightness(.75)"></div>
+  <div class="big" style="top:980px">Qual dos 3 você <em style="white-space:nowrap">mais vê?</em></div>
+  <div style="position:absolute;left:70px;top:1200px;display:flex;gap:16px;font-family:Inter;font-weight:500;font-size:30px">
+    <span class="pill" data-t="36.0"><b>1</b>Qualquer app</span><span class="pill" data-t="36.2"><b>2</b>Solto</span><span class="pill" data-t="36.4"><b>3</b>Buraco</span>
+  </div>
+  <div class="sub" data-t="37.4" style="top:1320px;color:#fff;font-weight:700">Comenta o número.</div>
+</section>
+</div>
+<script>
+const APP = n => `<div class="nav"><div class="logo"></div>${n}<div class="sp"></div><div class="av"></div></div>
+<div class="body"><div class="h1">Bem-vindo de volta</div><div class="muted">Continue de onde parou.</div>
+<div class="row"><div class="c"><div class="muted">Em andamento</div><div class="n">3</div></div>
+<div class="c"><div class="muted">Concluídos</div><div class="n">12</div></div>
+<div class="c"><div class="muted">Progresso</div><div class="bar"><i style="width:60%"></i></div></div></div>
+<div class="li"><div class="th"></div>Item de exemplo<div class="sp"></div><span class="btn">Ver</span></div>
+<div class="li"><div class="th"></div>Item de exemplo<div class="sp"></div><span class="btn">Ver</span></div>
+<div class="li"><div class="th"></div>Item de exemplo<div class="sp"></div><span class="btn">Ver</span></div></div>`;
+document.querySelectorAll('.app').forEach(f=>f.innerHTML=APP(f.dataset.nome||'Cursos'));
+document.getElementById('fix2').innerHTML=document.querySelector('#s3 .frame').innerHTML;
+
+const GAP=1.6, RT=1.06, CUTS=[14.45,18.52,26.63];
+const m=t=>(t+GAP*CUTS.filter(g=>g<t).length)/RT;
+const gs=i=>(CUTS[i]+GAP*i)/RT, ge=i=>gs(i)+GAP/RT;
+const AUD=40.49, TOTAL=AUD+1.0;
+const SC=[['s1',0,m(7.95)],['s2',m(7.95),gs(0)],['s3',gs(0),ge(0)],['s4',ge(0),gs(1)],['s5',gs(1),ge(1)],['s6',ge(1),gs(2)],['s7',gs(2),ge(2)],['s8',ge(2),m(35.5)],['s9',m(35.5),TOTAL]];
+window.SC=SC; window.TOTAL=TOTAL;
+const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+window.seek = t => {
+  for(const [id,a,b] of SC){
+    const el=document.getElementById(id), on=t>=a&&t<b;
+    el.style.opacity = on ? ease((t-a)/0.18) : 0;
+    if(!on) continue;
+    const loc=t-a, k=ease(loc/0.5);
+    el.querySelectorAll('.frame').forEach(f=>{ if(id==='s9') return; if(['s3','s5','s7'].includes(id)){f.style.transform='';return;} f.style.transform=`translateY(${(1-k)*40}px) scale(${1+0.025*loc/(b-a)})`;});
+    el.querySelectorAll('[data-t],[data-r],[data-out]').forEach(n=>{
+      let st = n.dataset.t!==undefined ? m(+n.dataset.t) : (n.dataset.r!==undefined ? a+ +n.dataset.r : a);
+      let p = ease((t-st)/0.28);
+      if(n.dataset.out!==undefined){ p = 1-ease((t-m(+n.dataset.out))/0.2); }
+      n.style.opacity=p;
+      if(n.classList.contains('grow')) n.style.transform=`scaleY(${p})`, n.style.transformOrigin='top';
+      else n.style.transform=`translateY(${(1-p)*18}px)`;
+    });
+  }
+  const c=document.getElementById('cur');
+  const q=ease(t/1.4); c.style.left=(980-168*q)+'px'; c.style.top=(1500-256*q)+'px';
+};
+window.show = n => seek((SC[n-1][1]+SC[n-1][2])/2+0.6);
+seek(0);
+window.ready = true;
+</script>
+</body></html>
