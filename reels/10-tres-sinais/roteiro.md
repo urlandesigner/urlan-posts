@@ -1,6 +1,6 @@
 # Reel 10: 3 sinais de tela de IA
 
-Status: pronto, 29/11/2026. Não agendado. Substitui os Reels 05 e 07.
+Status: rascunho na mLabs para 29/11/2026 16h30 (ext_MzcyMDI1ODIx.rSpQHndKmUWM01AI-Mwl2J). Não publica sozinho. Substitui os Reels 05 e 07.
 Custo: 1,65 crédito Higgsfield (narração, voz Mark, ElevenLabs). Vídeo em HTML + Playwright + ffmpeg.
 Formato: 1080x1920, 41,5 s, narração embutida (com pausas de 1,6 s pra cada correção e atempo 1,06).
 
