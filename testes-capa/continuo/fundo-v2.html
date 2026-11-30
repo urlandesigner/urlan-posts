@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0}html,body{width:7560px;height:1350px;overflow:hidden;background:#141118}svg{display:block}
+</style></head><body>
+<svg width="7560" height="1350" viewBox="0 0 7560 1350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .08 0"/>
+  </filter>
+  <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".06"/></pattern>
+  <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8A3BF0"/><stop offset="1" stop-color="#5A17B8"/></linearGradient>
+  <linearGradient id="p2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A20D1"/><stop offset="1" stop-color="#7B2FE0"/></linearGradient>
+</defs>
+<rect width="7560" height="1350" fill="#141118"/>
+<rect width="7560" height="1350" fill="url(#dots)"/>
+
+<!-- 1→2: círculo roxo gigante, aparece na borda do 1 e domina o 2 -->
+<circle cx="1720" cy="760" r="760" fill="url(#p1)"/>
+<!-- 2→3: anéis lilás cruzando o corte -->
+<g fill="none" stroke="#C9A8FF" stroke-width="4">
+  <circle cx="2160" cy="230" r="150" stroke-opacity=".55"/>
+  <circle cx="2160" cy="230" r="230" stroke-opacity=".25"/>
+</g>
+<!-- 3→4: faixa diagonal roxa atravessando o corte -->
+<rect x="2880" y="-300" width="300" height="2100" rx="150" fill="#5A17B8" transform="rotate(28 3240 675)"/>
+<!-- 4→5: bloco roxo que começa no fim do 4 e ocupa o 5 -->
+<rect x="4150" y="150" width="1250" height="1050" rx="140" fill="url(#p2)"/>
+<!-- 5→6: anel lilás no corte -->
+<circle cx="5400" cy="1150" r="190" fill="none" stroke="#C9A8FF" stroke-width="4" stroke-opacity=".5"/>
+<!-- 6→7: o 7 é roxo, com a borda curva invadindo o 6 -->
+<path d="M 6320 0 C 6200 300, 6200 1050, 6320 1350 L 7560 1350 L 7560 0 Z" fill="url(#p2)"/>
+
+<!-- a trilha: uma linha só que costura os 7 slides -->
+<path d="M -40 1180 C 400 1200, 800 1260, 1080 1150 S 1700 880, 2160 960 S 2950 1260, 3240 1180 S 3900 300, 4320 250 S 5000 330, 5400 560 S 6000 1200, 6480 1130 S 7200 860, 7600 920"
+  fill="none" stroke="#E8DCFF" stroke-width="9" stroke-linecap="round"/>
+<g fill="#141118" stroke="#E8DCFF" stroke-width="8">
+  <circle cx="1080" cy="1150" r="20"/><circle cx="2160" cy="960" r="20"/><circle cx="3240" cy="1180" r="20"/>
+  <circle cx="4320" cy="250" r="20"/><circle cx="5400" cy="560" r="20"/><circle cx="6480" cy="1130" r="20"/>
+</g>
+<rect width="7560" height="1350" filter="url(#grain)"/>
+</svg></body></html>

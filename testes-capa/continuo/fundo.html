@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0}html,body{width:7560px;height:1350px;overflow:hidden;background:#141118}
+svg{display:block}
+</style></head><body>
+<svg width="7560" height="1350" viewBox="0 0 7560 1350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <!-- cor de fundo que passa de um slide pro outro, com a troca sempre em cima do corte -->
+  <linearGradient id="bg" x1="0" x2="7560" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#141118"/>
+    <stop offset="0.105" stop-color="#141118"/>
+    <stop offset="0.175" stop-color="#5E1BBE"/>
+    <stop offset="0.265" stop-color="#6A20D1"/>
+    <stop offset="0.32" stop-color="#141118"/>
+    <stop offset="0.535" stop-color="#141118"/>
+    <stop offset="0.6" stop-color="#2A0F55"/>
+    <stop offset="0.70" stop-color="#2A0F55"/>
+    <stop offset="0.75" stop-color="#141118"/>
+    <stop offset="0.83" stop-color="#141118"/>
+    <stop offset="0.9" stop-color="#6A20D1"/>
+    <stop offset="1" stop-color="#7B2FE0"/>
+  </linearGradient>
+  <radialGradient id="g1"><stop offset="0" stop-color="#A255FD" stop-opacity=".55"/><stop offset="1" stop-color="#A255FD" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#C9A8FF" stop-opacity=".35"/><stop offset="1" stop-color="#C9A8FF" stop-opacity="0"/></radialGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0"/>
+  </filter>
+  <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="7560" height="1350" fill="url(#bg)"/>
+<rect width="7560" height="1350" fill="url(#dots)"/>
+
+<!-- brilhos centrados nos cortes: metade em cada slide -->
+<circle cx="1080" cy="380" r="520" fill="url(#g1)"/>
+<circle cx="3240" cy="1080" r="560" fill="url(#g1)"/>
+<circle cx="4320" cy="300" r="460" fill="url(#g2)"/>
+<circle cx="6480" cy="1000" r="560" fill="url(#g1)"/>
+
+<!-- formas grandes que atravessam o corte -->
+<circle cx="2160" cy="1210" r="300" fill="none" stroke="#C9A8FF" stroke-opacity=".18" stroke-width="3"/>
+<circle cx="2160" cy="1210" r="190" fill="none" stroke="#C9A8FF" stroke-opacity=".12" stroke-width="3"/>
+<rect x="5180" y="120" width="440" height="440" rx="80" fill="none" stroke="#C9A8FF" stroke-opacity=".16" stroke-width="3" transform="rotate(12 5400 340)"/>
+
+<!-- a trilha: uma linha só que costura os 7 slides -->
+<path d="M -40 1130
+  C 420 1180, 760 1240, 1080 1150
+  S 1620 860, 2160 960
+  S 2900 1240, 3240 1170
+  S 3900 300, 4320 250
+  S 5000 330, 5400 520
+  S 6000 1180, 6480 1120
+  S 7200 820, 7600 900"
+  fill="none" stroke="#C9A8FF" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 0"/>
+<!-- pontos na trilha, um por corte -->
+<g fill="#141118" stroke="#C9A8FF" stroke-width="6">
+  <circle cx="1080" cy="1150" r="16"/><circle cx="2160" cy="960" r="16"/><circle cx="3240" cy="1170" r="16"/>
+  <circle cx="4320" cy="250" r="16"/><circle cx="5400" cy="520" r="16"/><circle cx="6480" cy="1120" r="16"/>
+</g>
+<rect width="7560" height="1350" filter="url(#grain)"/>
+</svg></body></html>

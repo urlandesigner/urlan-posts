@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0}html,body{width:7560px;height:1350px;overflow:hidden;background:#0E0B12}svg{display:block}
+</style></head><body>
+<svg width="7560" height="1350" viewBox="0 0 7560 1350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="170"/></filter>
+  <filter id="blur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="90"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .2 0"/>
+  </filter>
+  <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".22" stop-color="#000" stop-opacity="0"/>
+    <stop offset=".75" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/>
+  </linearGradient>
+</defs>
+<rect width="7560" height="1350" fill="#0E0B12"/>
+<!-- campos de cor desfocados; cada troca de cor fica em cima de um corte (1080, 2160, ...) -->
+<g filter="url(#blur)">
+  <!-- 1→2: roxo nasce no canto do 1 e enche o 2 -->
+  <ellipse cx="1700" cy="700" rx="760" ry="820" fill="#6A20D1"/>
+  <ellipse cx="1800" cy="520" rx="380" ry="380" fill="#9B4DFF" opacity=".8"/>
+  <!-- 2→3: resto do roxo vazando pra borda do 3 -->
+  <ellipse cx="2300" cy="1150" rx="320" ry="380" fill="#4B14A6" opacity=".9"/>
+  <!-- 3: brilho lilás discreto no alto -->
+  <ellipse cx="2950" cy="150" rx="300" ry="200" fill="#C9A8FF" opacity=".28"/>
+  <!-- 4→5: violeta profundo atravessando o corte -->
+  <ellipse cx="4500" cy="760" rx="820" ry="760" fill="#3A1280"/>
+  <ellipse cx="4380" cy="1100" rx="420" ry="300" fill="#7B2FE0" opacity=".7"/>
+  <!-- 5→6: roxo saindo pela borda direita do 5 -->
+  <ellipse cx="5450" cy="350" rx="300" ry="420" fill="#5A17B8" opacity=".8"/>
+  <!-- 6→7: roxo vivo começa no fim do 6 e toma o 7 -->
+  <ellipse cx="7050" cy="675" rx="900" ry="900" fill="#7120D1"/>
+  <ellipse cx="7150" cy="560" rx="420" ry="420" fill="#A255FD" opacity=".85"/>
+</g>
+<g filter="url(#blur2)">
+  <ellipse cx="1080" cy="1250" rx="260" ry="140" fill="#B98CFF" opacity=".35"/>
+  <ellipse cx="6480" cy="160" rx="240" ry="130" fill="#B98CFF" opacity=".3"/>
+</g>
+<rect width="7560" height="1350" fill="url(#vig)"/>
+<rect width="7560" height="1350" filter="url(#grain)"/>
+</svg></body></html>
