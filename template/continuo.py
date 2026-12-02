@@ -6,6 +6,8 @@ Lê post.json no formato do template Texto escuro (cover, slides[text/sub/pos], 
 import json, re, sys, pathlib
 from playwright.sync_api import sync_playwright
 from PIL import Image
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import fundo_luz
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = (ROOT / 'template/fonts').as_uri()
@@ -53,7 +55,7 @@ CSS = f'''@font-face{{font-family:GSF;src:url({FONTS}/google-sans-flex-latin-ful
 .box{{position:absolute;left:84px;right:84px}}
 .t{{font-weight:800;font-size:96px;line-height:1;letter-spacing:-3px}}
 .t em{{font-style:normal;color:#C9A8FF}}
-.vivo .t{{line-height:1.08}}.vivo .t em{{color:#fff;background:#141118;padding:0 16px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+.vivo .t{{line-height:1.15}}.vivo .t em{{color:#fff;background:#141118;padding:0 16px;border-radius:14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
 .rule{{width:300px;height:8px;border-radius:4px;background:#A255FD;margin:44px 0 36px}}
 .vivo .rule{{background:#fff}}
 .sub{{font-size:44px;font-weight:500;line-height:1.25;color:#E3DCEC;letter-spacing:-.3px}}
@@ -88,10 +90,7 @@ def main(pasta, saida):
                  f'<div class="card"><img src="{AVATAR}"><div>@urlan.design<br>AI Product Designer</div><span>Seguir</span></div>')
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        pg = b.new_page(viewport={'width': W * n, 'height': H})
-        pg.set_content(f'<html><body style="margin:0">{fundo_svg(tons)}</body></html>'); pg.wait_for_timeout(800)
-        pg.screenshot(path=str(out / 'fundo.png'))
-        tira = Image.open(out / 'fundo.png').convert('RGB')
+        tira = fundo_luz.gerar(tons)  # luz calculada em float, sem banding
         pg = b.new_page(viewport={'width': W, 'height': H})
         for i, html in enumerate(corpo):
             tira.crop((i * W, 0, (i + 1) * W, H)).save(out / f'bg-{i+1:02d}.png')
