@@ -1,0 +1,50 @@
+{
+  "style": "continuo",
+  "tag": "IA NO DESIGN",
+  "cover": {
+    "title": "A IA te deixou mais rápido. Por que seu dia não ficou mais curto?",
+    "title_md": "A IA te deixou <em>mais rápido.</em> Por que seu dia não ficou mais curto?"
+  },
+  "slides": [
+    {
+      "text": "A NN/g ouviu **521** profissionais de UX.",
+      "sub": "Designers, pesquisadores e PMs contaram como usam IA no trabalho. Saiu em outubro.",
+      "pos": "top"
+    },
+    {
+      "text": "A maioria passou a trabalhar **mais rápido**.",
+      "sub": "Nota média do efeito da IA no tempo das tarefas: 4,2 de 5.",
+      "pos": "middle"
+    },
+    {
+      "text": "Mas o humor ficou **morno**.",
+      "sub": "O sentimento médio foi 3,57 de 5. E 69% dos comentários tinham alguma queixa.",
+      "pos": "bottom"
+    },
+    {
+      "text": "O tempo vai pra **conferir** a IA.",
+      "sub": "Qualidade da resposta foi a maior barreira, citada por 54% das pessoas.",
+      "pos": "top"
+    },
+    {
+      "text": "E a cobrança por **mais entrega** cresceu.",
+      "sub": "Muita gente relatou pressão pra usar IA e prazo apertado, sem tempo de ajustar o fluxo.",
+      "pos": "middle"
+    },
+    {
+      "text": "Trate a resposta da IA como **rascunho**.",
+      "sub": "A NN/g sugere medir se o trabalho chega melhor ao usuário, não só mais rápido.",
+      "pos": "bottom"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "A IA te deu tempo",
+      "ou mais **trabalho**?"
+    ]
+  },
+  "caption": "A IA deixou suas tarefas mais rápidas, mas a semana continua cheia?\n\nVocê não tá sozinho nessa. A Nielsen Norman Group ouviu 521 profissionais de UX. A maioria disse que as tarefas ficaram mais rápidas, mas o sentimento sobre a IA ficou só um pouco acima do neutro. A queixa mais comum nos comentários foi ter que conferir e corrigir o que ela entrega.\n\nA pesquisa completa tá no site da NN/g.\n\nE pra você, a IA deu tempo ou mais trabalho? Comenta aí.\n\n#uxdesign #designdeproduto #inteligenciaartificial",
+  "sources": [
+    "https://www.nngroup.com/articles/ai-in-ux-survey-26/"
+  ]
+}
