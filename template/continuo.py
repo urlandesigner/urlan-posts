@@ -3,7 +3,7 @@
 Uso: python3 template/continuo.py <pasta-do-post> [saida]
 Lê post.json no formato do template Texto escuro (cover, slides[text/sub/pos], closing.lines).
 """
-import json, re, sys, pathlib
+import json, re, os, sys, pathlib
 from playwright.sync_api import sync_playwright
 from PIL import Image
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -13,6 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = (ROOT / 'template/fonts').as_uri()
 AVATAR = (ROOT / 'template/assets/avatar-hd.webp').as_uri()
 W, H = 1080, 1350
+ENFASE = os.environ.get('ENFASE', 'peso')  # peso (padrão, aprovado em 01/12) | branco | cor
 
 # tom de cada slide: "vivo" (roxo cheio) ou "escuro"; a luz sempre cruza o corte entre eles
 def plano(n):
@@ -64,8 +65,13 @@ CSS = f'''@font-face{{font-family:GSF;src:url({FONTS}/google-sans-flex-latin-ful
 .card{{position:absolute;left:84px;right:84px;bottom:150px;height:180px;border-radius:28px;background:rgba(20,17,24,.55);border:2px solid rgba(255,255,255,.14);display:flex;align-items:center;padding:0 36px;gap:32px}}
 .card img{{width:116px;height:116px;border-radius:50%;object-fit:cover}}
 .card div{{flex:1;font-weight:500;font-size:34px;line-height:1.35;color:#EADDFF}}
-.card span{{background:#fff;color:#7120D1;font-weight:700;font-size:34px;height:84px;padding:0 42px;border-radius:999px;display:flex;align-items:center}}'''
+%EXTRA%.card span{{background:#fff;color:#7120D1;font-weight:700;font-size:34px;height:84px;padding:0 42px;border-radius:999px;display:flex;align-items:center}}'''
 
+EXTRA = {
+  'cor': '',
+  'branco': '.t em,.vivo .t em{color:#fff;background:none;padding:0}.vivo .t{line-height:1}',
+  'peso': '.t{font-weight:380;letter-spacing:-2.5px}.t em,.vivo .t em{font-weight:850;color:#fff;background:none;padding:0}.vivo .t{line-height:1}',
+}
 md = lambda s: re.sub(r'\*\*(.+?)\*\*', r'<em>\1</em>', s)
 POS = {'top': 'top:250px', 'middle': 'top:470px', 'bottom': 'bottom:190px'}
 
@@ -95,7 +101,7 @@ def main(pasta, saida):
         for i, html in enumerate(corpo):
             tira.crop((i * W, 0, (i + 1) * W, H)).save(out / f'bg-{i+1:02d}.png')
             f = out / f'_s{i+1:02d}.html'
-            f.write_text(f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="s {tons[i]}" '
+            f.write_text(f'<html><head><meta charset="utf-8"><style>{CSS.replace("%EXTRA%", EXTRA[ENFASE])}</style></head><body><div class="s {tons[i]}" '
                          f'style="background-image:url(bg-{i+1:02d}.png)">{hd(i+1)}{html}{ft}</div></body></html>')
             pg.goto(f.as_uri())
             pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300)
