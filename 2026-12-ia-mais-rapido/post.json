@@ -50,5 +50,10 @@
   "cover_override": {
     "imagem": "testes-capa/serie/capa-ia-mais-rapido.html",
     "nota": "capa série com ampulheta 3D (Higgsfield nano_banana_pro); fechamento em testes-capa/serie/fechamento-ia-mais-rapido.html"
+  },
+  "mlabs": {
+    "id": "ext_MzcyOTA1NTE5.vIyp7R8dRRnvDKlWZTZua-",
+    "status": "agendado",
+    "publicacao": "2026-12-04T18:00:00-03:00"
   }
 }
