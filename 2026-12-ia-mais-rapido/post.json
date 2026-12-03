@@ -46,5 +46,9 @@
   "caption": "A IA deixou suas tarefas mais rápidas, mas a semana continua cheia?\n\nVocê não tá sozinho nessa. A Nielsen Norman Group ouviu 521 profissionais de UX. A maioria disse que as tarefas ficaram mais rápidas, mas o sentimento sobre a IA ficou só um pouco acima do neutro. A queixa mais comum nos comentários foi ter que conferir e corrigir o que ela entrega.\n\nA pesquisa completa tá no site da NN/g.\n\nE pra você, a IA deu tempo ou mais trabalho? Comenta aí.\n\n#uxdesign #designdeproduto #inteligenciaartificial",
   "sources": [
     "https://www.nngroup.com/articles/ai-in-ux-survey-26/"
-  ]
+  ],
+  "cover_override": {
+    "imagem": "testes-capa/serie/capa-ia-mais-rapido.html",
+    "nota": "capa série com ampulheta 3D (Higgsfield nano_banana_pro); fechamento em testes-capa/serie/fechamento-ia-mais-rapido.html"
+  }
 }
