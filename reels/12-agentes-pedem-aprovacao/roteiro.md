@@ -2,11 +2,11 @@
 
 Status: roteiro pronto, 04/12/2026. Sem narração, sem vídeo, sem rascunho na mLabs. Nada gerado com crédito.
 Origem: post da Tera (@somostera, 04/12/2026) sobre Muse e Claude Duet no Brasil. Ângulo próprio: a tela de aprovação, que o post original não aborda.
-Gancho: "Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação." (hookscore 51,6, OK). Nota humana 84,5 (passou).
+Gancho: "Dois agentes de IA estão chegando ao Brasil. E pedem sua aprovação." (reconferir hookscore).
 Tamanho: cerca de 110 palavras, perto de 42 s falado.
 
 ## Fala
-Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação. O Muse, da Meta, chegou dia 3, grátis pra maioria dos usos, até no WhatsApp. O Claude Duet, da Anthropic, já aceita conta do Brasil numa lista de espera. Antes de ações sensíveis, como mandar e-mail ou pagar, os dois param e perguntam. Essa pergunta tá numa tela. E é ela que decide se a gente confia no agente ou desliga ele. Uma tela boa mostra o que o agente vai fazer, deixa você mudar antes de aprovar e ainda deixa desfazer. Quem desenha produto vai desenhar muito isso. Qual ação você nunca deixaria um agente fazer sozinho? Comenta aí.
+Dois agentes de IA estão chegando ao Brasil. E pedem sua aprovação. O Muse, da Meta, chegou dia 3, grátis pra maioria dos usos, até no WhatsApp. O Claude Duet, da Anthropic, já aceita conta do Brasil numa lista de espera. Antes de ações sensíveis, como mandar e-mail ou pagar, os dois param e perguntam. Essa pergunta tá numa tela. E é ela que decide se a gente confia no agente ou desliga ele. Uma tela boa mostra o que o agente vai fazer, deixa você mudar antes de aprovar e ainda deixa desfazer. Quem desenha produto vai desenhar muito isso. Qual ação você nunca deixaria um agente fazer sozinho? Comenta aí.
 
 ## Cenas sugeridas (HTML, sem imagem paga)
 1. Gancho: dois cartões lado a lado, "Muse" e "Duet", e um botão "Aprovar" aparecendo entre eles.
@@ -17,7 +17,7 @@ Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação. O Muse, da Meta,
 6. CTA: pergunta em tela grande.
 
 ## Legenda sugerida
-Dois agentes de IA chegaram ao Brasil nos últimos dias: o Muse, da Meta, e o Claude Duet, da Anthropic.
+Dois agentes de IA estão chegando ao Brasil: o Muse, da Meta, e o Claude Duet, da Anthropic.
 
 Os dois pedem sua aprovação antes de ações sensíveis, como enviar e-mail ou pagar. Esse pedido é uma tela, e quem desenha produto vai desenhar muitas delas.
 
