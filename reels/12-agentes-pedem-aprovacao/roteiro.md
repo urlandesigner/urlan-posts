@@ -1,6 +1,6 @@
 # Reel 12: agentes pedem aprovação (Muse e Claude Duet)
 
-Status: roteiro pronto, 04/12/2026. Sem narração, sem vídeo, sem rascunho na mLabs. Nada gerado com crédito.
+Status: vídeo pronto com narração (Mark, 1,95 crédito) e rascunho na mLabs (ext_MzczMTA5NTE5.IVvxkU8C7VBMp49GzGZX3F). Sem data, não publica sozinho.
 Origem: post da Tera (@somostera, 04/12/2026) sobre Muse e Claude Duet no Brasil. Ângulo próprio: a tela de aprovação, que o post original não aborda.
 Gancho: "Dois agentes de IA estão chegando ao Brasil. E pedem sua aprovação." (reconferir hookscore).
 Tamanho: cerca de 110 palavras, perto de 42 s falado.
@@ -23,7 +23,7 @@ Os dois pedem sua aprovação antes de ações sensíveis, como enviar e-mail ou
 
 O Muse chegou ao Brasil em 3 de dezembro, com uso gratuito para a maioria das necessidades. O Duet está em lista de espera (prévia de pesquisa) para contas Pro, Max e Ultra, e o Brasil está entre os países aceitos.
 
-A tela do vídeo é um exemplo criado pro vídeo.
+A tela de aprovação do vídeo é um exemplo criado por mim.
 
 Qual ação você nunca deixaria um agente fazer sozinho? Comenta aqui.
 
