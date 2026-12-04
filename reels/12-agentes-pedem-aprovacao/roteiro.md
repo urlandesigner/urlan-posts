@@ -6,7 +6,7 @@ Gancho: "Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação." (hooks
 Tamanho: cerca de 110 palavras, perto de 42 s falado.
 
 ## Fala
-Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação. O Muse, da Meta, chegou dia 3, de graça, até no WhatsApp. O Claude Duet, da Anthropic, já aceita conta do Brasil numa lista de espera. Antes de mandar e-mail, pagar ou apagar algo, os dois param e perguntam. Essa pergunta tá numa tela. E é ela que decide se a gente confia no agente ou desliga ele. Uma tela boa mostra o que o agente vai fazer, deixa você mudar antes de aprovar e ainda deixa desfazer. Quem desenha produto vai desenhar muito isso. Qual ação você nunca deixaria um agente fazer sozinho? Comenta aí.
+Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação. O Muse, da Meta, chegou dia 3, grátis pra maioria dos usos, até no WhatsApp. O Claude Duet, da Anthropic, já aceita conta do Brasil numa lista de espera. Antes de ações sensíveis, como mandar e-mail ou pagar, os dois param e perguntam. Essa pergunta tá numa tela. E é ela que decide se a gente confia no agente ou desliga ele. Uma tela boa mostra o que o agente vai fazer, deixa você mudar antes de aprovar e ainda deixa desfazer. Quem desenha produto vai desenhar muito isso. Qual ação você nunca deixaria um agente fazer sozinho? Comenta aí.
 
 ## Cenas sugeridas (HTML, sem imagem paga)
 1. Gancho: dois cartões lado a lado, "Muse" e "Duet", e um botão "Aprovar" aparecendo entre eles.
@@ -17,11 +17,11 @@ Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação. O Muse, da Meta,
 6. CTA: pergunta em tela grande.
 
 ## Legenda sugerida
-Dois agentes de IA chegaram ao Brasil quase juntos: o Muse, da Meta, e o Claude Duet, da Anthropic.
+Dois agentes de IA chegaram ao Brasil nos últimos dias: o Muse, da Meta, e o Claude Duet, da Anthropic.
 
 Os dois pedem sua aprovação antes de ações sensíveis, como enviar e-mail ou pagar. Esse pedido é uma tela, e quem desenha produto vai desenhar muitas delas.
 
-O Muse está disponível desde 3 de dezembro. O Duet aceita contas do Brasil por lista de espera, nos planos Pro, Max e Ultra.
+O Muse chegou ao Brasil em 3 de dezembro, com uso gratuito para a maioria das necessidades. O Duet está em lista de espera (prévia de pesquisa) para contas Pro, Max e Ultra, e o Brasil está entre os países aceitos.
 
 A tela do vídeo é um exemplo criado pro vídeo.
 
@@ -35,5 +35,5 @@ Qual ação você nunca deixaria um agente fazer sozinho? Comenta aqui.
 - Post de origem (não citar como fonte de fato): https://www.instagram.com/p/DgiaOHsoDm6/
 
 ## Pontos a decidir
-- "Quase juntos" na legenda: não tenho a data exata em que o Duet abriu a lista no Brasil, só que o Muse chegou dia 3. Se preferir, troque por "nos últimos dias".
+- Datas: só o Muse tem data (3/12). O Duet não tem data divulgada, por isso a legenda diz "nos últimos dias"; confirmado que o Brasil está na lista.
 - "Quem desenha produto vai desenhar muito isso" é opinião do Urlan, não fato de fonte.
