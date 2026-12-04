@@ -2,7 +2,7 @@
 
 Status: roteiro pronto, 04/12/2026. Sem narração, sem vídeo, sem rascunho na mLabs. Nada gerado com crédito.
 Origem: post da Tera (@somostera, 04/12/2026) sobre Muse e Claude Duet no Brasil. Ângulo próprio: a tela de aprovação, que o post original não aborda.
-Gancho: "Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação." (hookscore 51,6, OK). Nota humana 85 no roteiro anterior; reconferir antes de narrar.
+Gancho: "Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação." (hookscore 51,6, OK). Nota humana 84,5 (passou).
 Tamanho: cerca de 110 palavras, perto de 42 s falado.
 
 ## Fala
@@ -19,7 +19,7 @@ Dois agentes de IA chegaram ao Brasil. E pedem sua aprovação. O Muse, da Meta,
 ## Legenda sugerida
 Dois agentes de IA chegaram ao Brasil quase juntos: o Muse, da Meta, e o Claude Duet, da Anthropic.
 
-Os dois pedem sua aprovação antes de ações sensíveis, como enviar e-mail ou pagar. Esse pedido é uma tela, e quem desenha produto vai desenhar muitas dela.
+Os dois pedem sua aprovação antes de ações sensíveis, como enviar e-mail ou pagar. Esse pedido é uma tela, e quem desenha produto vai desenhar muitas delas.
 
 O Muse está disponível desde 3 de dezembro. O Duet aceita contas do Brasil por lista de espera, nos planos Pro, Max e Ultra.
 
@@ -35,5 +35,5 @@ Qual ação você nunca deixaria um agente fazer sozinho? Comenta aqui.
 - Post de origem (não citar como fonte de fato): https://www.instagram.com/p/DgiaOHsoDm6/
 
 ## Pontos a decidir
-- "Quase juntos" na legenda: o Duet entrou na lista do Brasil por volta do fim de novembro (a página de ajuda tem cerca de 8 dias), e o Muse no dia 3. Não afirmar uma data para o Duet.
+- "Quase juntos" na legenda: não tenho a data exata em que o Duet abriu a lista no Brasil, só que o Muse chegou dia 3. Se preferir, troque por "nos últimos dias".
 - "Quem desenha produto vai desenhar muito isso" é opinião do Urlan, não fato de fonte.
