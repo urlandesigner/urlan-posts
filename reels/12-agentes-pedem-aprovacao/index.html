@@ -102,65 +102,66 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#131216}
 .tag span{width:52px;height:52px;border-radius:50%;background:#B98CFF;color:#131216;font-family:GSF;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center}
 .toast{position:absolute;left:70px;width:880px;background:#1E1C23;border:1px solid #34303D;border-radius:20px;padding:22px 28px;font-family:Inter;font-weight:500;font-size:28px;color:#EDE7F6;display:flex;justify-content:space-between}
 .toast b{color:#B98CFF;font-weight:500}
-#s2>:not(.kick):not(.big),#s3>:not(.kick):not(.big),#s4>:not(.kick):not(.big){margin-top:190px}#s1>.cardx,#s1>.sub{margin-top:230px}#s7>.chat{margin-top:60px}</style></head><body><div id="stage">
+#s2>:not(.kick):not(.big),#s3>:not(.kick):not(.big),#s4>:not(.kick):not(.big){margin-top:190px}#s1>.cardx,#s1>.sub{margin-top:230px}#s7>.chat{margin-top:60px}
+.task{display:flex;align-items:center;gap:22px;background:#1E1C23;border:1px solid #34303D;border-radius:24px;padding:34px 34px;margin-bottom:18px;font-family:Inter;font-weight:500;font-size:44px;color:#EDE7F6}
+.task i{flex:none;width:64px;height:64px;border-radius:50%;background:#B98CFF;color:#131216;font-style:normal;font-family:GSF;font-weight:800;font-size:36px;display:flex;align-items:center;justify-content:center}
+.notif{position:absolute;left:70px;width:880px;background:#fff;color:#111827;border-radius:28px;padding:30px;font-family:Inter;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.notif .t{display:flex;align-items:center;gap:14px;font-weight:500;font-size:26px;color:#6B7280}
+.notif p{font-weight:500;font-size:38px;line-height:1.3;margin-top:16px}
+.app{position:absolute;left:70px;width:880px;display:flex;align-items:center;justify-content:space-between;background:#1E1C23;border:1px solid #34303D;border-radius:24px;padding:26px 32px;font-family:Inter;font-weight:500;font-size:34px;color:#EDE7F6;opacity:.55}
+.app b{font-size:22px;letter-spacing:3px;color:#8F8A99;font-weight:500}
+#s2 .src{margin-top:0}#s3>:not(.kick):not(.big){margin-top:300px}#s1>.big{margin-top:300px}#s2>div:nth-of-type(2){margin-top:120px}#s4>:not(.kick):not(.big){margin-top:150px}#s7>.chat{margin-top:0}</style></head><body><div id="stage">
 <section class="scene" id="s1">
-  <div class="big" style="top:330px;font-size:104px">Dois agentes de IA <em>estão chegando ao Brasil.</em></div>
-  <div class="cardx" style="top:960px;padding:30px"><div class="hd"><span class="dot"></span>Agente quer enviar um e-mail</div>
-  <div class="acts"><span>Cancelar</span><span class="ok">Aprovar</span></div></div>
-  <div class="sub" style="top:1290px;color:#fff;font-weight:700">E pedem sua aprovação.</div>
+  <div class="big" style="top:380px;font-size:112px">Chegou ao Brasil uma IA que <em>faz as coisas por você.</em></div>
 </section>
 <section class="scene" id="s2">
   <div class="kick good">META</div>
-  <div class="big"><em>Muse</em> chegou dia 3.</div>
-  <div class="two" style="top:700px"><div><h4>iOS</h4></div><div><h4>Android</h4></div><div><h4>Web</h4></div></div>
-  <div class="two" style="top:960px"><div style="border-color:#B98CFF"><h4>WhatsApp</h4><p>Dá pra conversar com o Muse por lá.</p></div></div>
-  <div class="sub" style="top:1280px">Grátis pra maioria dos usos.</div>
-  <div class="src"><b>about.fb.com/br</b> 03/12/2026</div>
+  <div class="big"><em>Muse.</em> Ele não só responde.</div>
+  <div style="position:absolute;left:70px;width:880px;top:700px">
+    <div class="task" data-at="2.2"><i>&#10003;</i>Compara preços</div>
+    <div class="task" data-at="3.3"><i>&#10003;</i>Reserva viagem</div>
+    <div class="task" data-at="4.4"><i>&#10003;</i>Preenche formulário</div>
+    <div class="task" data-at="5.5"><i>&#10003;</i>Negocia uma conta</div>
+  </div>
+  <div class="src" style="top:1500px"><b>about.fb.com/br</b> exemplos citados pela Meta</div>
 </section>
 <section class="scene" id="s3">
-  <div class="kick good">ANTHROPIC</div>
-  <div class="big"><em>Claude Duet</em> tem lista de espera.</div>
-  <div class="two" style="top:760px"><div><h4>Pro</h4></div><div><h4>Max</h4></div><div><h4>Ultra</h4></div></div>
-  <div class="two" style="top:1010px"><div style="border-color:#B98CFF"><h4>Brasil</h4><p>Entre os países aceitos, junto com EUA, Índia, Indonésia e Japão.</p></div></div>
-  <div class="src"><b>support.claude.com</b> prévia de pesquisa</div>
+  <div class="kick good">EM SEGUNDO PLANO</div>
+  <div class="big">Trabalha com o app fechado e <em>te chama.</em></div>
+  <div class="notif" style="top:760px"><div class="t"><span style="width:40px;height:40px;border-radius:12px;background:#B98CFF"></span>Muse &#183; agora</div><p>Preciso da sua aprovação pra continuar.</p></div>
+  <div class="ex" style="top:1090px">EXEMPLO CRIADO PRO VÍDEO</div>
 </section>
 <section class="scene" id="s4">
-  <div class="kick bad">ANTES DE AGIR</div>
-  <div class="big">Os dois <b>param e perguntam.</b></div>
-  <div class="cardx" style="top:640px"><div class="hd"><span class="dot"></span>Agente</div>
-    <h3 data-at="0.2">Enviar este e-mail?</h3>
-    <div class="mail" data-at="0.5"><b>Para:</b> Marina (cliente)<br><b>Assunto:</b> Proposta revisada<br>Oi Marina, segue a proposta com os novos prazos...</div>
-    <div class="acts" data-at="0.9"><span>Editar</span><span class="ok">Aprovar</span></div></div>
-  <div class="ex" style="top:1330px">EXEMPLO CRIADO PRO VÍDEO</div>
-  <div class="sub" style="top:1400px;font-size:36px">E-mail, pagamento, apagar algo.</div>
+  <div class="kick good">ONDE USAR</div>
+  <div class="big">Até no <em>WhatsApp.</em></div>
+  <div class="two" style="top:700px"><div><h4>iOS</h4></div><div><h4>Android</h4></div><div><h4>Web</h4></div></div>
+  <div class="two" style="top:960px"><div style="border-color:#B98CFF"><h4>WhatsApp</h4><p>Grátis pra maioria dos usos.</p></div></div>
+  <div class="src" style="top:1300px"><b>about.fb.com/br</b> 03/12/2026</div>
 </section>
 <section class="scene" id="s5">
+  <div class="kick bad">ANTES DE AGIR</div>
+  <div class="big">Pra mandar e-mail ou comprar, <b>ele pede aprovação.</b></div>
+  <div class="cardx" style="top:760px"><div class="hd"><span class="dot"></span>Muse</div>
+    <h3 data-at="0.3">Enviar este e-mail?</h3>
+    <div class="mail" data-at="0.8"><b>Para:</b> Marina (cliente)<br><b>Assunto:</b> Proposta revisada<br>Oi Marina, segue a proposta com os novos prazos...</div>
+    <div class="acts" data-at="1.4"><span>Editar</span><span class="ok">Aprovar</span></div></div>
+  <div class="ex" style="top:1450px">EXEMPLO CRIADO PRO VÍDEO</div>
+</section>
+<section class="scene" id="s6">
   <div class="kick good">O PONTO</div>
   <div class="big">Essa tela decide: <em>confiar ou desligar.</em></div>
   <div class="flip" style="top:860px"><span class="who">Confia</span><span class="arr">&#8644;</span><span class="who" style="border-color:#FF7A59">Desliga</span></div>
 </section>
-<section class="scene" id="s6">
-  <div class="kick good">UMA TELA BOA</div>
-  <div class="big">Mostra, deixa <em>mudar</em> e deixa <em>desfazer.</em></div>
-  <div class="cardx" style="top:700px"><div class="hd"><span class="dot"></span>Agente vai fazer</div>
-    <h3>Enviar este e-mail?</h3>
-    <div class="mail"><b>Para:</b> Marina (cliente)<br><b>Assunto:</b> Proposta revisada</div>
-    <div class="acts"><span>Editar</span><span class="ok">Aprovar</span></div></div>
-  <div class="tag" data-at="0.3" style="left:420px;top:640px"><span>1</span>Mostra o que vai fazer</div>
-  <div class="tag" data-at="3.0" style="left:60px;top:1200px"><span>2</span>Edita antes</div>
-  <div class="toast" data-at="5.3" style="top:1320px"><span>E-mail enviado</span><b>Desfazer</b></div>
-  <div class="tag" data-at="5.3" style="left:560px;top:1400px"><span>3</span>Desfaz depois</div>
-</section>
 <section class="scene" id="s7">
-  <div class="big" style="top:380px">Qual ação você <em>nunca</em> deixaria um agente fazer sozinho?</div>
+  <div class="big" style="top:380px">Qual ação você <em>nunca</em> deixaria uma IA fazer sozinha?</div>
   <div class="sub" style="top:900px;color:#fff;font-weight:700">Comenta aí.</div>
-  <div class="chat" style="top:1100px">  <div class="input">Adicione um comentário...<b></b></div></div>
+  <div class="chat" style="top:1160px"><div class="input">Adicione um comentário...<b></b></div></div>
 </section>
 </div><script>
 // [inicio, fim] de cada cena, em segundos (tempos estimados da fala)
 window.show=n=>document.querySelectorAll('.scene').forEach(s=>s.classList.toggle('on',s.id==='s'+n));
-const T=[[0,4.7],[4.7,10.7],[10.7,15.7],[15.7,21.5],[21.5,27.4],[27.4,37.3],[37.3,41.7]];
-window.DUR=41.7;
+const T=[[0,5.7],[5.7,12.8],[12.8,17.1],[17.1,20.9],[20.9,25.3],[25.3,28.7],[28.7,33.1]];
+window.DUR=33.1;
 const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
 window.seek=t=>{
   let n=T.findIndex(([a,b])=>t>=a&&t<b); if(n<0)n=T.length-1;
