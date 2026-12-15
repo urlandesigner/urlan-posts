@@ -1,0 +1,155 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:GSF;src:url(fonts/google-sans-flex-latin-full-normal.woff2);font-weight:100 1000}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2);font-weight:500}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0c10}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:GSF,sans-serif;color:#fff;
+ background:radial-gradient(900px 700px at 85% 12%,rgba(255,176,98,.30),transparent 60%),radial-gradient(1000px 900px at 10% 95%,rgba(122,86,214,.28),transparent 62%),#0d0c10}
+#grain{position:absolute;inset:0;opacity:.12;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")}
+.h{position:absolute;left:70px;width:940px;top:270px;font-weight:800;font-size:68px;line-height:1;letter-spacing:-2px;display:none}
+.h em{font-style:normal;color:#C9A8FF}
+.q{position:absolute;left:70px;width:940px;top:420px;font-weight:800;font-size:112px;line-height:.98;letter-spacing:-4px;display:none}
+.q em{font-style:normal;color:#C9A8FF}
+.phone{position:absolute;left:250px;top:470px;width:580px;height:1010px;border-radius:78px;background:#16151b;padding:14px;box-shadow:0 0 0 2px #2b2a33,0 50px 120px rgba(0,0,0,.65),0 0 160px rgba(201,168,255,.12)}
+.screen{position:relative;width:100%;height:100%;border-radius:66px;overflow:hidden;background:#1f1e1c}
+.scr{position:absolute;inset:0;display:none}
+/* chat */
+.ctop{position:absolute;left:0;right:0;top:0;height:120px;background:#1f1e1c;display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px;font-family:Inter;font-weight:500;font-size:29px;color:#ece9e2;border-bottom:1px solid #34322e}
+.msgs{position:absolute;left:0;right:0;top:120px;bottom:96px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px 20px;gap:16px;overflow:hidden;font-family:Inter}
+.u{align-self:flex-end;max-width:420px;background:#3a3834;border-radius:26px;border-bottom-right-radius:8px;padding:15px 22px;font-size:27px;line-height:1.3;color:#ece9e2;display:none}
+.c{align-self:flex-start;max-width:470px;font-size:27px;line-height:1.35;color:#ece9e2;display:none}
+.c .sp{color:#D97757;margin-right:8px}
+.pv{align-self:stretch;background:#2a2926;border:1px solid #3d3b36;border-radius:30px;padding:18px;display:none}
+.sz{display:flex;gap:10px;margin-top:14px}
+.sz span{flex:1;text-align:center;border-radius:14px;padding:11px 0;font-size:22px;color:#b9b4a8;border:1px solid #45423c}
+.sz span.on{background:#ece9e2;color:#1f1e1c;border-color:#ece9e2;font-weight:500}
+.addb{margin-top:14px;text-align:center;border-radius:18px;padding:17px 0;font-weight:500;font-size:25px;background:#C9A8FF;color:#17111f}
+.inp{position:absolute;left:0;right:0;bottom:0;height:96px;background:#1f1e1c;padding:16px 20px;font-family:Inter}
+.inp div{height:64px;border-radius:32px;background:#2a2926;color:#8f8a7f;font-size:24px;display:flex;align-items:center;padding:0 24px}
+/* widgets */
+.w-water{--c:#C9A8FF;--k:#1c1230;background:var(--c);color:var(--k);border-radius:36px;padding:22px 26px;font-family:Inter;position:relative}
+.w-water.blue{--c:#7DB2FF;--k:#08203f}
+.w-water .l{font-weight:500;font-size:21px;letter-spacing:2px;opacity:.7}
+.w-water .v{font-family:GSF;font-weight:800;font-size:76px;letter-spacing:-3px;line-height:1.05;margin-top:2px}
+.w-water .g{position:absolute;right:26px;top:24px;font-weight:500;font-size:22px;opacity:.7}
+.w-water .bar{height:16px;border-radius:8px;background:rgba(0,0,0,.14);margin-top:8px;overflow:hidden}
+.w-water .fill{height:100%;border-radius:8px;background:var(--k);opacity:.85}
+.pv .w-water{padding:16px 22px;border-radius:28px}.pv .w-water .v{font-size:56px}
+/* home */
+.home{background:linear-gradient(170deg,#3b2d6e,#17142a 55%,#0e0d18)}
+.sb{position:absolute;left:44px;top:34px;font-family:GSF;font-weight:700;font-size:28px;color:#fff}
+.isl{position:absolute;left:50%;top:22px;width:150px;height:42px;margin-left:-75px;border-radius:21px;background:#000}
+.hw{position:absolute;left:26px;right:26px;display:none}
+.w-trip{background:#1d1c24;border:1px solid #34323f;border-radius:36px;padding:22px 28px;font-family:Inter;height:180px}
+.w-trip .l{font-weight:500;font-size:21px;letter-spacing:2px;color:#9a93a8}
+.w-trip .v{font-family:GSF;font-weight:800;font-size:92px;letter-spacing:-4px;line-height:1.05;color:#fff;margin-top:2px}
+.w-trip .v small{font-size:38px;letter-spacing:-1px;color:#C9A8FF;margin-left:8px}
+.w-shop{background:#f4f1ea;color:#1c1b19;border-radius:36px;padding:20px 26px;font-family:Inter;height:288px}
+.w-shop .t{display:flex;align-items:center;justify-content:space-between;font-weight:500;font-size:25px}
+.w-shop .t i{font-style:normal;font-size:18px;background:#1c1b19;color:#f4f1ea;border-radius:999px;padding:5px 12px}
+.w-shop .r{display:flex;justify-content:space-between;font-size:23px;padding:9px 0;border-bottom:1px solid #dcd7cb}
+.w-shop .r b{font-weight:500}
+.w-shop .ask{margin-top:14px;height:50px;border-radius:25px;background:#e5e0d3;color:#7b766a;font-size:21px;display:flex;align-items:center;padding:0 20px}
+.dock{position:absolute;left:26px;right:26px;bottom:26px;height:120px;border-radius:40px;background:rgba(255,255,255,.12);display:flex;justify-content:space-around;align-items:center}
+.dock i{width:84px;height:84px;border-radius:24px;display:block}
+.tap{position:absolute;width:90px;height:90px;border-radius:50%;border:5px solid #fff;background:rgba(255,255,255,.25);display:none}
+/* chips */
+.chip{position:absolute;left:70px;width:940px;height:124px;border-radius:34px;background:#1B1A20;border:1px solid #34303D;display:none;align-items:center;padding:0 38px;font-weight:700;font-size:48px;letter-spacing:-1px}
+.chip span{margin-left:auto;font-family:Inter;font-weight:500;font-size:30px;letter-spacing:0;color:#CFC8DD}
+.chip.hl{background:#C9A8FF;color:#17111f;border-color:#C9A8FF}
+.chip.hl span{color:#3a2a5e}
+.ex{position:absolute;left:0;width:1080px;text-align:center;top:1510px;font-family:Inter;font-weight:500;font-size:24px;letter-spacing:3px;color:#9a93a8;display:none}
+.src{position:absolute;left:70px;top:1560px;font-family:Inter;font-weight:500;font-size:22px;color:#9a93a8;display:none}
+.src b{font-weight:500;color:#E3DCF0;background:#24222A;border:1px solid #3a3644;border-radius:8px;padding:6px 12px;margin-right:10px}
+.cta{position:absolute;left:70px;width:940px;top:960px;font-weight:700;font-size:64px;display:none}
+.ci{position:absolute;left:70px;width:940px;top:1180px;background:#1B1A20;border:1px solid #34303D;border-radius:28px;padding:22px;font-family:Inter;display:none}
+.ci div{display:flex;align-items:center;background:#24222A;border-radius:18px;padding:18px 22px;font-size:28px;color:#9C96A8}.ci b{margin-left:auto;width:52px;height:52px;border-radius:50%;background:#C9A8FF}
+</style></head><body><div id="stage"><div id="grain"></div>
+
+<div class="h" data-a="0" data-b="4.0">Agora o Claude cria <em>widget pro seu celular.</em></div>
+<div class="h" data-a="4.0" data-b="7.5">Você descreve. <em>Ele monta.</em></div>
+<div class="h" data-a="7.5" data-b="14.3">Água. Viagem. <em>Pedidos da loja.</em></div>
+<div class="h" data-a="14.3" data-b="16.7">Não gostou? <em>Pede pra mudar.</em></div>
+<div class="h" data-a="16.7" data-b="19.2">Atualiza com o app <em>fechado.</em></div>
+<div class="h" data-a="19.2" data-b="22.2">Vale pra <em>iPhone, iPad e Android.</em></div>
+<div class="h" data-a="22.2" data-b="25.6">É <em>beta.</em> Só nos planos Pro, Max e Ultra.</div>
+<div class="q" data-a="25.6" data-b="28.9">Qual widget você pediria <em>primeiro?</em></div>
+
+<div class="phone" id="phone"><div class="screen">
+ <div class="scr" id="chat">
+  <div class="ctop">Claude</div>
+  <div class="msgs">
+   <div class="u" data-a="0.8">Faz um widget pra eu controlar quanto de água bebi hoje</div>
+   <div class="c" data-a="2.4"><span class="sp">&#10043;</span>Pronto. Escolha o tamanho e adicione à tela inicial.</div>
+   <div class="pv" data-a="4.2"><div class="w-water"><div class="l">ÁGUA</div><div class="g">meta 2 L</div><div class="v">1,2 L</div><div class="bar"><div class="fill" style="width:60%"></div></div></div>
+    <div class="sz"><span>Pequeno</span><span class="on">Médio</span><span>Grande</span></div><div class="addb" id="addb">Adicionar à tela inicial</div></div>
+   <div class="u" data-a="14.8">Deixa mais azul e com meta de 3 litros</div>
+  </div>
+  <div class="inp"><div>Responder ao Claude</div></div>
+ </div>
+ <div class="scr home" id="home">
+  <div class="isl"></div><div class="sb" id="clk">9:41</div>
+  <div class="hw" id="hw1" data-a="7.7" style="top:108px"><div class="w-water" style="height:200px"><div class="l">ÁGUA</div><div class="g">meta 2 L</div><div class="v">1,2 L</div><div class="bar"><div class="fill" style="width:60%"></div></div></div></div>
+  <div class="hw" id="hw2" data-a="8.9" style="top:328px"><div class="w-trip"><div class="l">VIAGEM</div><div class="v">12<small>dias</small></div><div class="l" style="margin-top:6px">para embarcar</div></div></div>
+  <div class="hw" id="hw3" data-a="12.2" style="top:528px"><div class="w-shop"><div class="t">Pedidos da loja<i>Android</i></div><div class="r"><span>#1042 Camiseta preta</span><b>R$ 89</b></div><div class="r"><span>#1041 Caneca</span><b>R$ 45</b></div><div class="r"><span>#1040 Boné</span><b>R$ 69</b></div><div class="ask">O que vendeu mais hoje?</div></div></div>
+  <div class="dock"><i style="background:#4b8cff"></i><i style="background:#37c27a"></i><i style="background:#ff9a3d"></i><i style="background:#e0558f"></i></div>
+ </div>
+ <div class="tap" id="tap"></div>
+</div></div>
+
+<div class="chip" data-a="19.6" style="top:560px">iPhone e iPad<span>iOS 26.4 ou mais novo</span></div>
+<div class="chip" data-a="20.9" style="top:714px">Android<span>12 ou mais novo</span></div>
+<div class="chip hl" data-a="22.4" style="top:868px">Beta<span>pode errar de primeira</span></div>
+<div class="chip" data-a="23.6" style="top:1022px">Pro · Max · Ultra<span>planos pagos</span></div>
+
+<div class="ex" data-a="0.4" data-b="25.6">SIMULAÇÃO CRIADA PRO VÍDEO</div>
+<div class="src" data-a="7.5" data-b="14.3"><b>claude.com</b>exemplos oficiais da Anthropic</div>
+<div class="src" data-a="19.2" data-b="25.6"><b>support.claude.com</b>requisitos oficiais</div>
+<div class="cta" data-a="25.6" data-b="28.9" style="color:#fff">Comenta aí.</div>
+<div class="ci" data-a="26.1" data-b="28.9"><div>Adicione um comentário...<b></b></div></div>
+</div>
+<script>
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x)),ease=p=>1-Math.pow(1-p,3);
+window.DUR=28.9;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const pop=(e,a,t)=>{if(t<a){e.style.display='none';return;}e.style.display='block';
+ const p=ease(cl((t-a)/0.45,0,1));e.style.opacity=p;e.style.transform='scale('+(0.88+0.12*p)+')';};
+window.seek=t=>{
+ $$('.h,.q,.ex,.src,.cta,.ci').forEach(e=>{const a=+e.dataset.a,b=+e.dataset.b;
+  const on=t>=a&&t<b;e.style.display=on?'block':'none';
+  if(on){const p=ease(cl((t-a)/0.45,0,1)),o=cl((b-t)/0.25,0,1);e.style.opacity=p*o;e.style.translate='0 '+((1-p)*26)+'px';}});
+ $$('.chip').forEach(e=>{const a=+e.dataset.a,on=t>=a&&t<25.6;e.style.display=on?'flex':'none';
+  if(on){const p=ease(cl((t-a)/0.4,0,1));e.style.opacity=p*cl((25.6-t)/0.25,0,1);e.style.translate='0 '+((1-p)*24)+'px';}});
+ // celular
+ const ph=$('#phone');const show=t<19.2;
+ ph.style.opacity=show?cl(t/0.5,0,1)*cl((19.2-t)/0.3,0,1):0;
+ ph.style.transform='translateY('+((1-ease(cl(t/0.7,0,1)))*80)+'px)';
+ const chatOn=(t<7.5)||(t>=14.3&&t<16.7),homeOn=!chatOn&&show;
+ $('#chat').style.display=chatOn?'block':'none';$('#home').style.display=homeOn?'block':'none';
+ // mensagens do chat
+ $$('.u,.c,.pv').forEach(m=>{const a=+m.dataset.a;if(t<a){m.style.display='none';return;}m.style.display='block';
+  const p=ease(cl((t-a)/0.35,0,1));m.style.opacity=p;m.style.translate='0 '+((1-p)*24)+'px';});
+ // widgets da tela inicial
+ ['#hw1','#hw2','#hw3'].forEach(s=>pop($(s),+$(s).dataset.a,t));
+ $('#clk').textContent=t>=17.9?'10:12':'9:41';
+ // tema e valores da agua
+ const blue=t>=16.0,upd=t>=17.9;
+ const val=upd?'1,6 L':'1,2 L',pct=blue?(upd?53:40):60,goal=blue?'meta 3 L':'meta 2 L';
+ $$('.w-water').forEach(w=>{
+  const inHome=!!w.closest('#home');
+  const b=inHome?(t>=16.7&&blue):blue;
+  w.classList.toggle('blue',b);
+  w.querySelector('.v').textContent=(inHome&&t<16.7)?'1,2 L':val;
+  w.querySelector('.fill').style.width=((inHome&&t<16.7)?60:pct)+'%';
+  w.querySelector('.g').textContent=(inHome&&t<16.7)?'meta 2 L':goal;});
+ // toque no botao
+ const b1=$('#addb'),tap=$('#tap'),on=t>=6.3&&t<7.4;
+ b1.style.transform=(t>=6.9&&t<7.5)?'scale(.95)':'scale(1)';
+ tap.style.display=on&&chatOn?'block':'none';tap.style.opacity=cl((t-6.3)/0.4,0,1)*cl((7.4-t)/0.25,0,1);
+ if(on&&chatOn){const pr=$('#phone').getBoundingClientRect(),bb=b1.getBoundingClientRect();
+  tap.style.left=(bb.left-pr.left-14+bb.width/2-45)+'px';tap.style.top=(bb.top-pr.top-14+bb.height/2-45)+'px';
+  tap.style.transform='scale('+(1.25-0.25*ease(cl((t-6.3)/0.6,0,1)))+')';}
+};
+seek(0);window.ready=true;
+</script></body></html>
