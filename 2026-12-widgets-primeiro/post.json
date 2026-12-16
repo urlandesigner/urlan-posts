@@ -1,0 +1,61 @@
+{
+  "style": "texto",
+  "tag": "IA NO DESIGN",
+  "cover": {
+    "title": "Como criar o seu primeiro widget no Claude"
+  },
+  "slides": [
+    {
+      "text": "Antes, confira o **plano** e o sistema.",
+      "sub": "Beta nos planos Pro, Max e Ultra. iPhone e iPad com iOS 26.4 ou mais novo, Android 12 ou mais novo.",
+      "pos": "top",
+      "size": "xl"
+    },
+    {
+      "text": "Peça o widget **em uma frase**.",
+      "sub": "No chat do Claude, diga o que ele deve mostrar e como deve ficar. Exemplo: um controle de água.",
+      "pos": "middle"
+    },
+    {
+      "text": "No **iPhone**, segure a tela e adicione.",
+      "sub": "Toque em Editar, Adicionar Widget, Claude e escolha o seu widget.",
+      "pos": "bottom"
+    },
+    {
+      "text": "No **Android**, use o botão do chat.",
+      "sub": "Escolha o tamanho e toque em Adicionar à tela inicial.",
+      "pos": "top"
+    },
+    {
+      "text": "Não gostou? **Peça a mudança**.",
+      "sub": "Diga o ajuste no mesmo chat onde o widget foi criado.",
+      "pos": "middle"
+    },
+    {
+      "text": "Cada widget tem **limite** por dia.",
+      "sub": "Ele pode consultar o Claude até 30 vezes por dia. Criar e mudar também gasta seu uso.",
+      "pos": "bottom"
+    },
+    {
+      "text": "Abra o app **toda semana**.",
+      "sub": "Depois de cerca de 7 dias sem abrir, o widget pode parar de atualizar.",
+      "pos": "top"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Qual widget você",
+      "pediria **primeiro**?"
+    ]
+  },
+  "caption": "Dá pra criar um widget do Claude pra tela inicial do celular em poucos passos.\n\nVocê atualiza o app, descreve o que o widget deve mostrar e adiciona à tela. Funciona no iPhone, iPad e Android, mas está em beta nos planos Pro, Max e Ultra. Os passos mudam um pouco entre os sistemas, e cada widget tem limite de uso por dia.\n\nSalva este post pra consultar na hora de criar o seu.\n\nQual widget você pediria primeiro? Comenta aí.\n\n#claude #widgets #inteligenciaartificial #iphone",
+  "sources": [
+    "https://claude.com/resources/articles/make-widgets",
+    "https://support.claude.com/en/articles/18999074",
+    "https://support.claude.com/en/articles/18999073"
+  ],
+  "cover_override": {
+    "imagem": "testes-capa/serie/capa-widgets-primeiro.html",
+    "nota": "capa série com fundo gerado em HTML (sem crédito); fechamento no mesmo visual em testes-capa/serie/fechamento-widgets-primeiro.html"
+  }
+}
