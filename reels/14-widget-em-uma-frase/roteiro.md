@@ -1,6 +1,6 @@
 # Reel 14 (Reel 5 da série widgets): Widget em uma frase
 
-Status: roteiro (16/12/2026). Sem narração, sem montagem, sem rascunho na mLabs. Nada gasto além do clipe de abertura (5 créditos, Grok Video 1.5 Lite).
+Status: vídeo montado (16/12/2026), aguardando aprovação do Urlan. Sem rascunho na mLabs. Gastos: clipe de abertura 5 créditos + narração 1,35 crédito (text2speech_v2, voz Mark).
 Formato: 1080x1920, cerca de 26 s. Abertura com o clipe `abertura-clip.mp4` (áudio removido, ampliado para 1080x1920), depois a conversa simulada no celular (mesma linguagem do Reel 13). Sem trilha embutida; música pela mLabs.
 Não prometo "30 segundos" no vídeo: nenhuma fonte oficial dá esse tempo.
 Custo estimado: cerca de 1,4 crédito (narração, voz Mark).
@@ -34,5 +34,5 @@ Qual widget você pediria? Comenta aqui.
 - https://support.claude.com/en/articles/18999074 (iPhone) e /18999073 (Android): passo a passo de adicionar o widget; mudanças pedidas no chat original; contagem regressiva de viagem como exemplo.
 
 ## Pontos a decidir
-- Narração (cerca de 1,4 crédito) aguardando aprovação.
+- Narração gerada (27 s). Falta: aprovar o vídeo, capa e rascunho na mLabs (música pela mLabs).
 - Sobreposição com o carrossel 2 (mesmos passos de adicionar): o Reel mostra o fazer, o carrossel guarda o passo a passo.
