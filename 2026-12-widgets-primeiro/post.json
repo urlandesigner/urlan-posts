@@ -57,5 +57,10 @@
   "cover_override": {
     "imagem": "testes-capa/serie/capa-widgets-primeiro.html",
     "nota": "capa série com fundo gerado em HTML (sem crédito); fechamento no mesmo visual em testes-capa/serie/fechamento-widgets-primeiro.html"
+  },
+  "mlabs": {
+    "id": "ext_Mzc0OTU5ODMw.rKMQMICrAjOO6NPin_skHT",
+    "status": "rascunho",
+    "publicacao": "2026-12-17T09:30:00-03:00"
   }
 }
