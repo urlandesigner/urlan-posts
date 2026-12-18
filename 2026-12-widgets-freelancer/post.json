@@ -51,7 +51,7 @@
   ],
   "cover_override": {
     "imagem": "testes-capa/serie/capa-widgets-freelancer.html",
-    "nota": "PROVISÓRIO: usa o fundo do carrossel 2 (bg-widgets-hf.png) até o Urlan aprovar 1 geração nova no Higgsfield (2 créditos). Fechamento em testes-capa/serie/fechamento-widgets-freelancer.html Slides 2 a 5 (lista numerada e widgets de exemplo) são gerados por testes-capa/serie/slides-widgets-freelancer.py; render.py gera o texto equivalente, mas os PNGs finais vêm do script."
+    "nota": "capa série com fundo gerado no Higgsfield (nano_banana_pro, 2 créditos, job c94dd054-9293-4685-bd4b-d8d10ee7703f, testes-capa/serie/bg-widgets-freelancer.png); fechamento no mesmo visual (testes-capa/serie/fechamento-widgets-freelancer.html). Slides 2 a 5 (lista numerada e widgets de exemplo) vêm de testes-capa/serie/slides-widgets-freelancer.py."
   },
   "mlabs": {
     "status": "nao_criado"
