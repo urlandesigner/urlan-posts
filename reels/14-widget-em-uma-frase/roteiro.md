@@ -1,6 +1,6 @@
 # Reel 14 (Reel 5 da série widgets): Widget em uma frase
 
-Status: vídeo montado (16/12/2026), aguardando aprovação do Urlan. Sem rascunho na mLabs. Gastos: clipe de abertura 5 créditos + narração 1,35 crédito (text2speech_v2, voz Mark).
+Status: vídeo montado (16/12/2026). Rascunho na mLabs criado em 18/12/2026 (id ext_Mzc1Mzk0ODk2.SOu9t-7CKoULLdVHRjU5Wh, data armazenada 31/12 09:30, não agendado). Falta: capa (enviar manual em "Enviar Imagem"), música pela mLabs e confirmar o agendamento no link https://publish.mlabs.io/schedule/375394896/edit. Gastos: clipe de abertura 5 créditos + narração 1,35 crédito.
 Formato: 1080x1920, cerca de 26 s. Abertura com o clipe `abertura-clip.mp4` (áudio removido, ampliado para 1080x1920), depois a conversa simulada no celular (mesma linguagem do Reel 13). Sem trilha embutida; música pela mLabs.
 Não prometo "30 segundos" no vídeo: nenhuma fonte oficial dá esse tempo.
 Custo estimado: cerca de 1,4 crédito (narração, voz Mark).
