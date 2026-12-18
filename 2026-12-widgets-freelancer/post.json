@@ -54,6 +54,10 @@
     "nota": "capa série com fundo gerado no Higgsfield (nano_banana_pro, 2 créditos, job c94dd054-9293-4685-bd4b-d8d10ee7703f, testes-capa/serie/bg-widgets-freelancer.png); fechamento no mesmo visual (testes-capa/serie/fechamento-widgets-freelancer.html). Slides 2 a 5 (lista numerada e widgets de exemplo) vêm de testes-capa/serie/slides-widgets-freelancer.py."
   },
   "mlabs": {
-    "status": "nao_criado"
+    "id": "ext_Mzc1MzkwMDcy.Z7j9uWn7nkGnq_jnGKooxQ",
+    "status": "rascunho",
+    "publicacao": "2026-12-22T09:30:00-03:00",
+    "link": "https://publish.mlabs.io/schedule/375390072/edit",
+    "commit_midia": "cbc2a1ffdeec234898de37e535df0dec1cd7ee2d"
   }
 }
