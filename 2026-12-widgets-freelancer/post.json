@@ -1,0 +1,59 @@
+{
+  "style": "texto",
+  "tag": "IA NO DESIGN",
+  "cover": {
+    "title": "Widgets pra designer freelancer"
+  },
+  "slides": [
+    {
+      "text": "3 ideias de widget pra **designer freelancer**.",
+      "sub": "São sugestões minhas, não exemplos da Anthropic. Dá pra pedir cada uma em uma frase.",
+      "pos": "top",
+      "size": "xl"
+    },
+    {
+      "text": "**Prazos** dos clientes na tela inicial.",
+      "sub": "Peça um widget que leia uma planilha com cliente, entrega e data.",
+      "pos": "middle"
+    },
+    {
+      "text": "A **reunião** de hoje com botão de entrar.",
+      "sub": "O exemplo oficial de preparo de reunião já traz um botão de entrar.",
+      "pos": "bottom"
+    },
+    {
+      "text": "**Contagem regressiva** da entrega.",
+      "sub": "A Anthropic cita contagem de lançamento. Troque pelo dia da entrega ao cliente.",
+      "pos": "top"
+    },
+    {
+      "text": "Peça **assim**.",
+      "sub": "Faz um widget com os prazos de entrega da minha planilha, ordenados pela data.",
+      "pos": "middle"
+    },
+    {
+      "text": "Dois **limites** antes de pedir.",
+      "sub": "Cada widget usa um app conectado, e ainda não dá pra compartilhar widgets.",
+      "pos": "bottom"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Qual widget",
+      "ajudaria **você**?"
+    ]
+  },
+  "caption": "Três ideias de widget do Claude pra quem trabalha como designer freelancer: prazos dos clientes, a reunião de hoje e a contagem regressiva da entrega.\n\nSão sugestões minhas. Pela Anthropic, cada widget usa um app conectado, ou sites que você aprova, e ainda não dá pra compartilhar. A função está em beta nos planos Pro, Max e Ultra.\n\nSalva pra pedir o seu.\n\nQual widget ajudaria você? Comenta aí.\n\n#claude #widgets #designer #freelancer #inteligenciaartificial",
+  "sources": [
+    "https://claude.com/resources/articles/make-widgets",
+    "https://support.claude.com/en/articles/18999074",
+    "https://support.claude.com/en/articles/18999073"
+  ],
+  "cover_override": {
+    "imagem": "testes-capa/serie/capa-widgets-freelancer.html",
+    "nota": "PROVISÓRIO: usa o fundo do carrossel 2 (bg-widgets-hf.png) até o Urlan aprovar 1 geração nova no Higgsfield (2 créditos). Fechamento em testes-capa/serie/fechamento-widgets-freelancer.html"
+  },
+  "mlabs": {
+    "status": "nao_criado"
+  }
+}
