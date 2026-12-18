@@ -1,6 +1,7 @@
 # Reel 13: Claude cria widgets pro celular
 
-Status: roteiro (15/12/2026). Sem narração, sem vídeo, sem rascunho na mLabs. Nada gerado com crédito.
+Status: publicado em 16/12/2026 às 09:30. https://www.instagram.com/reel/DhAiFNdhfR6/
+Métricas em 18/12 (mLabs): 54 visualizações, alcance 36, 4 curtidas, 1 comentário, 0 salvamentos, 0 compartilhamentos.
 Formato: 1080x1920, cerca de 32 s. Conversa simulada no celular (mesma linguagem do Reel 12 v3), mostrando widgets aparecendo na tela inicial. Sem trilha embutida; música pela mLabs.
 Gancho: "Agora o Claude cria widget pro seu celular só com uma descrição." (hookscore 48,8, fraco; vale testar o mais curto "Agora o Claude cria widget pro seu celular." 47,0). Nota humana 92.
 Custo estimado: cerca de 1,5 crédito (narração, voz Mark).
