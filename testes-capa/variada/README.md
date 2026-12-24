@@ -16,3 +16,8 @@ Estrutura fixa, fundo livre. Gerar: `python3 capa.py [nome]`. Fundos: Higgsfield
 ## v4 (24/12/2026): imagem sempre tratada
 Correção do Urlan: a referência (@craftwork.design) quase nunca usa foto crua. A identidade vem do tratamento (cor irreal, pontilhado, pixel, letras, grão, luz borrada).
 `python3 efeitos.py` gera os fundos; `python3 capa.py v4/<nome>` monta a capa. Sem custo de crédito, parte dos fundos das versões anteriores.
+
+## v5 (24/12/2026): cenas e efeito localizado
+Padrões da referência vistos de perto: cor por elemento (não um filtro só), efeito só em parte da imagem, contorno colorido com preto puro, forma abstrata com textura, interface como imagem. Não copiar composição de capa deles.
+`python3 cenas.py` (nuvens, mar, couro, escritorio) e `python3 interface.py`; depois `python3 capa.py v5/<nome>`.
+Só `bruto-escritorio.png` é gerado (job 7502ca54-cae3-4db2-bfb6-9ab329a2a181, 2 créditos); o resto é código.

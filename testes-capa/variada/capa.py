@@ -45,6 +45,16 @@ CAPAS.update({   # v4: fundos tratados por efeitos.py
  "v4/busto": dict(bg="v4/bg-busto.png", a="Onde buscar", t="Telas<br>reais", b="além do Dribbble", titulo="#fff", mao="#fff", rodape="#fff", sombra="0 2px 16px rgba(3,28,20,.85)"),
  "v4/tinta": dict(bg="v4/bg-tinta.png", a="5 duplas novas", t="Color<br>combos", b="Parte 4", titulo="#fff", mao="#fff", rodape="#fff"),
 })
+CAPAS.update({   # v5: cenas de cenas.py e interface
+ "v5/erro": dict(bg="v5/bg-escritorio.png", a="Quem começa com IA no design", t="O maior<br>erro", b="Teste da NN/g", titulo="#fff", mao="#D8FF5E", rodape="#fff",
+    veu="radial-gradient(ellipse 560px 330px at 50% 47%,rgba(11,10,51,.62) 40%,rgba(11,10,51,0)),radial-gradient(ellipse 260px 120px at 50% 92%,rgba(11,10,51,.75) 30%,rgba(11,10,51,0))"),
+ "v5/temas": dict(bg="v5/bg-nuvens.png", a="Temas no Claude Code", t="Com a sua<br>marca", b="No app desktop", titulo="#fff", mao="#FFB347", rodape="#fff"),
+ "v5/pergunta": dict(bg="v5/bg-mar.png", a="Antes de criar a tela", t="A IA<br>pergunta", b="você responde", titulo="#fff", mao="#FFE9C2", rodape="#fff",
+    veu="radial-gradient(ellipse 240px 100px at 50% 92%,rgba(3,26,34,.92) 45%,rgba(3,26,34,0))"),
+ "v5/ux": dict(bg="v5/bg-couro.png", a="Mais rápido, não mais leve", t="IA no<br>UX", b="Pesquisa com 521 pessoas", titulo="#fff", mao="#fff", rodape="#fff", sombra="0 3px 26px rgba(60,5,20,.7)",
+    veu="linear-gradient(180deg,rgba(30,4,14,0) 74%,rgba(30,4,14,.8) 100%)"),
+ "v5/widgets": dict(bg="v5/bg-interface.png", a="Ideias de", t="Widgets", b="pra designer freelancer", titulo="#fff", mao="#FFE25A", rodape="#fff"),
+})
 V2 = "--v2" in sys.argv
 if V2:
     CAPAS["freelancer"].update(textura="led", cel=8, forca=.24)
