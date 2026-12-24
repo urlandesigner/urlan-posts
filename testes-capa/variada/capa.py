@@ -37,6 +37,14 @@ CAPAS.update({   # v3: imagens escolhidas pelo impacto, texto da primeira versã
     titulo="#15131A", mao="#15131A", rodape="#15131A", sombra="none", zoom=1.0,
     veu="radial-gradient(ellipse 520px 400px at 50% 47%,rgba(255,255,255,.96) 62%,rgba(255,255,255,0)),radial-gradient(ellipse 230px 110px at 50% 91%,#fff 55%,rgba(255,255,255,0))"),
 })
+CAPAS.update({   # v4: fundos tratados por efeitos.py
+ "v4/polvo": dict(bg="v4/bg-polvo.png", a="Bombando", t="Repos do<br>GitHub", b="Parte 4", titulo="#fff", mao="#7FE7FF", rodape="#fff", rodape_x=-365),
+ "v4/astronauta": dict(bg="v4/bg-astronauta.png", a="Peça em uma frase", t="Seu<br>widget", b="no Claude", titulo="#fff", mao="#FFF3A6", rodape="#fff",
+    veu="radial-gradient(ellipse 300px 130px at 50% 91%,rgba(5,16,60,.9) 40%,rgba(5,16,60,0))"),
+ "v4/olho": dict(bg="v4/bg-olho.png", a="A IA pergunta antes", t="Posso?", b="Muse, o agente da Meta", titulo="#fff", mao="#FFB02E", rodape="#fff"),
+ "v4/busto": dict(bg="v4/bg-busto.png", a="Onde buscar", t="Telas<br>reais", b="além do Dribbble", titulo="#fff", mao="#fff", rodape="#fff", sombra="0 2px 16px rgba(3,28,20,.85)"),
+ "v4/tinta": dict(bg="v4/bg-tinta.png", a="5 duplas novas", t="Color<br>combos", b="Parte 4", titulo="#fff", mao="#fff", rodape="#fff"),
+})
 V2 = "--v2" in sys.argv
 if V2:
     CAPAS["freelancer"].update(textura="led", cel=8, forca=.24)
