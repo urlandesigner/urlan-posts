@@ -1,0 +1,82 @@
+{
+  "style": "combos",
+  "gap": "#15131A",
+  "pairs": [
+    {
+      "dark": [
+        "Deep sea",
+        "#06343B"
+      ],
+      "light": [
+        "Aqua Splash",
+        "#85CED1"
+      ]
+    },
+    {
+      "dark": [
+        "Midnight",
+        "#101B4D"
+      ],
+      "light": [
+        "Aqua Splash",
+        "#85CED1"
+      ]
+    },
+    {
+      "dark": [
+        "Wine",
+        "#4F0B26"
+      ],
+      "light": [
+        "Aqua Splash",
+        "#85CED1"
+      ]
+    },
+    {
+      "dark": [
+        "Aubergine",
+        "#35124A"
+      ],
+      "light": [
+        "Aqua Splash",
+        "#85CED1"
+      ]
+    },
+    {
+      "dark": [
+        "Espresso",
+        "#3A1D10"
+      ],
+      "light": [
+        "Aqua Splash",
+        "#85CED1"
+      ]
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Salve para",
+      "usar no seu",
+      "próximo",
+      "projeto"
+    ]
+  },
+  "caption": "A Pantone escolheu a cor de 2027: Aqua Splash, um azul esverdeado claro.\n\nMontei cinco duplas com ela, cada uma com uma cor escura diferente. Todas passam no teste de contraste pra texto, então dá pra usar uma como fundo e a outra como letra.\n\nAs combinações são sugestões minhas, não as paletas oficiais da Pantone. O HEX do Aqua Splash é uma aproximação pra tela.\n\nSalva pra usar no seu próximo projeto.\n\n#pantone #aquasplash #colorpalette #uidesign #productdesign",
+  "contrast": {
+    "Deep sea/Aqua Splash": 7.52,
+    "Midnight/Aqua Splash": 9.13,
+    "Wine/Aqua Splash": 8.34,
+    "Aubergine/Aqua Splash": 8.79,
+    "Espresso/Aqua Splash": 8.62
+  },
+  "sources": [
+    "https://www.pantone.com/na/en-us/color-of-the-year",
+    "https://www.pantone.com/na/en-us/articles/color-of-the-year/pantone-color-of-the-year-2027-aqua-splash-color-palettes",
+    "https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/",
+    "https://pantonecolors.net/pantone-color-of-the-year/"
+  ],
+  "note": "Páginas da Pantone lidas só pelo resultado de busca (o site bloqueou a leitura direta). HEX #85CED1 é aproximado, de fonte de terceiros (pantonecolors.net e Vistaprint). Slides 02-07: python3 template/combos.py 2026-12-color-combos-aqua. Capa: falta gerar o fundo.",
+  "mlabs": {
+    "status": "nao_criado"
+  }
+}
