@@ -20,8 +20,7 @@ def nuvens():
             l = np.clip(L[0]*(x-px)/q+L[1]*(y-py)/q+L[2]*z, 0, 1)*1.05+.1
             lum[m] = l[m]*np.clip(1.25-(py-(base-alt))/(alt*1.5), .35, 1.2); masc[m] = True
         m = (y > base-6) & (np.abs(x-cx) < larg*1.2); baixo[m] = True; lum[m] *= .6
-    monte(30, 262, 74, 78, 90); monte(196, 258, 66, 92, 90)
-    corte = (np.abs(x-108) < 44) & (y > 222); masc &= ~corte
+    monte(12, 288, 54, 112, 120); monte(206, 290, 50, 132, 120)
     t = (np.tile(B, (a//8+1, w//8+1))[:a, :w]+.5)/64; o = np.zeros((a, w, 3), np.uint8); o[:] = bgr("#0A0710")
     borda = masc & (cv2.erode(masc.astype(np.uint8), np.ones((3, 3), np.uint8)) == 0)
     px, py, q = 178, 14, 54; d = np.hypot(x-px, y-py); lp = np.clip((-(x-px)*.7+(y-py)*.55)/q*.9+.42, 0, 1)*(d < q)
