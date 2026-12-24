@@ -91,8 +91,18 @@ Antes de subir qualquer imagem, reler o texto com estas perguntas e corrigir o q
 ## Capas: referência fixa
 
 - **Toda capa nova usa como referência o Instagram @craftwork.design** (https://www.instagram.com/craftwork.design/), adaptado à marca. Salvo em 05/11/2026.
-- Padrão: estilo "série". Fundo gerado no Nano Banana Pro (diferente a cada post, roxo/lilás, centro calmo), título centralizado em 3 camadas (manuscrita Caveat / tema em Google Sans Flex 800 / manuscrita), uma cor de destaque puxada do fundo, sem textos nos cantos (decisão de 16/11/2026): só "Deslize pra ver" com seta, em 56 px, no rodapé.
-- Template da capa: `testes-capa/serie/capa.tpl.html`. Exemplos aprovados: `capa-repos`, `capa-cd`, `capa1` (color combos), `capa-dia-design-3d`.
+- **Padrão novo (aprovado pelo Urlan em 24/12/2026, substitui o fundo sempre roxo):** estrutura fixa, fundo livre.
+  - **Fixo:** título centralizado em 3 camadas (manuscrita Caveat 86px / tema em Google Sans Flex 800, 210px / manuscrita) e "Deslize pra ver" com seta, 56px, no rodapé. Sem textos nos cantos (decisão de 16/11/2026).
+  - **Livre:** cor e estilo do fundo. Não repetir estilo nem cor dominante em posts seguidos, nem dentro da mesma série. Roxo é uma cor entre as outras.
+  - **Duas famílias de fundo, alternando no feed (proposta inicial: metade de cada):**
+    1. **Abstrata, sem imagem:** só cor, forma, degradê e textura (`abstratas.py`: barras, aneis, bolas, aura, relevo, arcos). Sem crédito.
+    2. **Cena ou interface:** ilustração, paisagem ou telas flutuando (`cenas.py`, `interface.py`).
+  - **Nunca usar foto crua.** Toda imagem passa por tratamento (`efeitos.py`): paleta irreal, cor por elemento, pontilhado, pixel, letras, grão. O efeito pode entrar só em parte da imagem.
+  - A série se reconhece pelo título e pela "Parte X", não pelo fundo.
+  - Cor do texto conforme o fundo, sempre legível. O rodapé pode ir pra esquerda quando houver algo importante no meio.
+  - Não copiar a composição de uma capa específica da referência.
+- Gerador: `testes-capa/variada/capa.py` (ver o `README.md` da pasta). Exemplos: `v6` (abstratas, aprovadas em 24/12/2026) e `v5` (cenas e interface, ainda sem aprovação explícita). As versões anteriores ficam guardadas, não apagar.
+- Imagem gerada na Higgsfield custa cerca de 2 créditos: perguntar antes.
 - **Posição do título: igual em todas as capas da série.** Bloco do título (`.mid`) em `top:50%` com `translateY(-54%)`, título em 210px. Não usar `style` inline para subir, descer ou reduzir o título. Se o texto não couber, encurtar o texto, não mover o bloco. Motivo: no feed as capas aparecem lado a lado, e uma capa com o título mais alto parece desalinhada (feedback do Urlan em 12/11/2026, capa "Apps no Claude" estava em 40% e 190px).
 - Antes de agendar uma capa nova, comparar lado a lado com a capa anterior da série (mesma altura do título, mesmo tamanho).
 - Posts de opinião e explicativos usam o Texto escuro (ver "Templates oficiais").
