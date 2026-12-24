@@ -78,7 +78,7 @@
   "note": "Páginas da Pantone lidas só pelo resultado de busca (o site bloqueou a leitura direta). HEX #85CED1 é aproximado, de fonte de terceiros (pantonecolors.net e Vistaprint). Slides 02-07: python3 template/combos.py 2026-12-color-combos-aqua. Capa: renderizar testes-capa/serie/capa-aqua-splash.html (1080x1350) em slide-01.png.",
   "mlabs": {
     "id": "ext_Mzc2MTM5Mzgx.J_r1S9DNjQMP9e022odhFf",
-    "status": "agendado",
+    "status": "publicado",
     "publicacao": "2026-12-24T09:30:00-03:00",
     "link": "https://publish.mlabs.io/schedule/376139381/edit",
     "commit_midia": "3df65cb0d88b1d09c8cf045075a4895662b669a4"

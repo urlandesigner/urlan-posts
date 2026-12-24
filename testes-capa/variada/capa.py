@@ -1,0 +1,60 @@
+"""Capas variadas: estrutura fixa (título, fontes, rodapé), fundo/cor/textura livres.
+Uso: python3 capa.py [nome ...]   (sem nome, gera todas) -> <nome>.png 1080x1350
+textura: None ou "led" (grade de pontos, cel = tamanho do ponto em px). veu: CSS por cima do fundo."""
+import sys
+from pathlib import Path
+import numpy as np, cv2
+from playwright.sync_api import sync_playwright
+H = Path(__file__).parent
+CAPAS = {
+ "freelancer": dict(bg="bg-freelancer.png", a="Ideias de", t="Widgets", b="pra designer freelancer",
+    titulo="#E2321F", mao="#1B1714", rodape="#1B1714", sombra="none"),
+ "viagem": dict(bg="bg-viagem.png", a="Peça em uma frase", t="Seu<br>widget", b="no Claude",
+    titulo="#fff", mao="#14225A", rodape="#fff", sombra_mao="none", zoom=1.12, ancora=(0, .6),
+    veu="radial-gradient(ellipse 260px 110px at 50% 91%,rgba(8,20,84,.95) 40%,rgba(8,20,84,0))"),
+ "agentes": dict(bg="bg-agentes.png", a="A IA pergunta antes", t="Posso?", b="Muse, o agente da Meta",
+    titulo="#fff", mao="#8CFF55", rodape="#fff", textura="led", cel=9,
+    veu="linear-gradient(180deg,rgba(0,0,0,0) 76%,rgba(0,0,0,.9) 88%)"),
+ "referencias": dict(bg="bg-referencias.png", a="Onde buscar", t="Telas<br>reais", b="além do Dribbble",
+    titulo="#fff", mao="#FFE56B", rodape="#1D2B4A", rodape_x=-330,
+    veu="radial-gradient(ellipse 620px 430px at 52% 47%,rgba(22,52,110,.82),rgba(22,52,110,.62) 60%,rgba(22,52,110,0))"),
+ "repos-4": dict(bg="bg-repos-4.png", a="Bombando", t="Repos do<br>GitHub", b="Parte 4",
+    titulo="#10231D", mao="#10231D", rodape="#10231D", sombra="none", textura="led", cel=9, dx=265, rodape_x=-365),
+}
+def fundo(c):
+    im = cv2.imread(str(H/c["bg"])); h, w = im.shape[:2]
+    nh = int(w*1.25); y = (h-nh)//2
+    im = cv2.resize(im[y:y+nh], (1080, 1350), interpolation=cv2.INTER_AREA)
+    z, (ox, oy), dx = c.get("zoom", 1), c.get("ancora", (.5, .5)), c.get("dx", 0)   # ancora: ponto fixo do zoom; dx: empurra a imagem
+    M = np.float32([[z, 0, 1080*(1-z)*ox + dx], [0, z, 1350*(1-z)*oy]])
+    im = cv2.warpAffine(im, M, (1080, 1350), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    if c.get("textura") == "led":
+        n = c["cel"]; W2, H2 = -(-1080//n), -(-1350//n)
+        big = cv2.resize(cv2.resize(im, (W2, H2), interpolation=cv2.INTER_AREA), (W2*n, H2*n), interpolation=cv2.INTER_NEAREST)[:1350, :1080]
+        im = cv2.addWeighted(big, .6, im, .4, 0)
+        cel = np.zeros((n*8, n*8), np.uint8); cv2.circle(cel, (n*4, n*4), int(n*4.1), 255, -1, cv2.LINE_AA)
+        m = np.tile(cv2.resize(cel, (n, n), interpolation=cv2.INTER_AREA), (H2, W2))[:1350, :1080]
+        m = cv2.merge([cv2.addWeighted(m, .24, np.full_like(m, 255), .76, 0)]*3)
+        im = cv2.multiply(im, m, scale=1/255)
+    p = H/"_bg.png"; cv2.imwrite(str(p), im); return p.name
+def html(c):
+    s = c.get("sombra", "0 6px 40px rgba(0,0,0,.28)")
+    return f"""<!doctype html><meta charset=utf-8><style>
+@font-face{{font-family:GSF;src:url('../../template/fonts/google-sans-flex-latin-full-normal.woff2');font-weight:1 1000}}
+@font-face{{font-family:Caveat;src:url('../serie/caveat-latin-700-normal.woff2');font-weight:700}}
+body{{margin:0}}.c{{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:GSF}}
+.bg,.v{{position:absolute;inset:0;width:100%;height:100%}}
+.mid{{position:absolute;left:0;right:0;top:50%;transform:translateY(-54%);text-align:center}}
+.s{{font:700 86px/1 Caveat;color:{c['mao']};text-shadow:{c.get('sombra_mao', s)}}}
+.t{{font-weight:800;font-size:210px;line-height:.94;letter-spacing:-6px;margin:18px 0 26px;color:{c['titulo']};text-shadow:{s}}}
+.sw{{position:absolute;left:{c.get('rodape_x',0)}px;width:1080px;bottom:70px;text-align:center;font:700 56px/1 Caveat;color:{c['rodape']}}}.sw svg{{display:block;margin:0 auto 6px}}
+</style><div class=c><img class=bg src="{fundo(c)}"><div class=v style="background:{c.get('veu','none')}"></div>
+<div class=mid><div class=s>{c['a']}</div><div class=t>{c['t']}</div><div class=s>{c['b']}</div></div>
+<div class=sw><svg width=64 height=64 viewBox="0 0 24 24" fill=none stroke="{c['rodape']}" stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="M5 12h14M13 6l6 6-6 6"/></svg>Deslize pra ver</div></div>"""
+with sync_playwright() as p:
+    b = p.chromium.launch(); g = b.new_page(viewport={"width":1080,"height":1350}); f = H/"_tmp.html"
+    for n in sys.argv[1:] or CAPAS:
+        f.write_text(html(CAPAS[n])); g.goto(f.resolve().as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(300)
+        g.screenshot(path=str(H/f"{n}.png"))
+    b.close()
+for x in ("_tmp.html","_bg.png"): (H/x).unlink(missing_ok=True)
