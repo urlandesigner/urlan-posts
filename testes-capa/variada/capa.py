@@ -22,6 +22,21 @@ CAPAS = {
  "repos-4": dict(bg="bg-repos-4.png", a="Bombando", t="Repos do<br>GitHub", b="Parte 4",
     titulo="#10231D", mao="#10231D", rodape="#10231D", sombra="none", textura="led", cel=9, dx=265, rodape_x=-365),
 }
+CAPAS.update({   # v3: imagens escolhidas pelo impacto, texto da primeira versão
+ "v3/papagaio": dict(bg="v3/bg-papagaio.png", a="Ideias de", t="Widgets", b="pra designer freelancer",
+    titulo="#0A1836", mao="#0A1836", rodape="#0A1836", sombra="none", sombra_mao="0 0 10px rgba(255,236,214,.95),0 0 26px rgba(255,236,214,.9)",
+    zoom=1.05, ancora=(0, 0), dx=135, dy=-66, rodape_x=-330),
+ "v3/astronauta": dict(bg="v3/bg-astronauta.png", a="Peça em uma frase", t="Seu<br>widget", b="no Claude",
+    titulo="#fff", mao="#FFE04A", rodape="#fff", zoom=1.24, ancora=(0, 0),
+    veu="linear-gradient(180deg,rgba(20,30,10,0) 82%,rgba(20,30,10,.7) 100%)"),
+ "v3/olho": dict(bg="v3/bg-olho.png", a="A IA pergunta antes", t="Posso?", b="Muse, o agente da Meta",
+    titulo="#fff", mao="#FFB547", rodape="#fff", zoom=1.05, ancora=(.5, 0), dy=-66),
+ "v3/busto": dict(bg="v3/bg-busto.png", a="Onde buscar", t="Telas<br>reais", b="além do Dribbble",
+    titulo="#15131A", mao="#15131A", rodape="#15131A", sombra="none", zoom=.88, ancora=(.5, 0), dy=-125),
+ "v3/tinta": dict(bg="v3/bg-tinta.png", a="5 duplas novas", t="Color<br>combos", b="Parte 4",
+    titulo="#15131A", mao="#15131A", rodape="#15131A", sombra="none", zoom=1.0,
+    veu="radial-gradient(ellipse 520px 400px at 50% 47%,rgba(255,255,255,.96) 62%,rgba(255,255,255,0)),radial-gradient(ellipse 230px 110px at 50% 91%,#fff 55%,rgba(255,255,255,0))"),
+})
 V2 = "--v2" in sys.argv
 if V2:
     CAPAS["freelancer"].update(textura="led", cel=8, forca=.24)
@@ -33,8 +48,8 @@ def fundo(c):
     im = cv2.imread(str(H/c["bg"])); h, w = im.shape[:2]
     nh = int(w*1.25); y = (h-nh)//2
     im = cv2.resize(im[y:y+nh], (1080, 1350), interpolation=cv2.INTER_AREA)
-    z, (ox, oy), dx = c.get("zoom", 1), c.get("ancora", (.5, .5)), c.get("dx", 0)   # ancora: ponto fixo do zoom; dx: empurra a imagem
-    M = np.float32([[z, 0, 1080*(1-z)*ox + dx], [0, z, 1350*(1-z)*oy]])
+    z, (ox, oy), dx = c.get("zoom", 1), c.get("ancora", (.5, .5)), c.get("dx", 0)   # dy: idem na vertical; ancora: ponto fixo do zoom; dx: empurra a imagem
+    M = np.float32([[z, 0, 1080*(1-z)*ox + dx], [0, z, 1350*(1-z)*oy + c.get('dy', 0)]])
     im = cv2.warpAffine(im, M, (1080, 1350), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
     if c.get("textura") == "led":
         n = c["cel"]; W2, H2 = -(-1080//n), -(-1350//n)
@@ -63,7 +78,7 @@ body{{margin:0}}.c{{position:relative;width:1080px;height:1350px;overflow:hidden
 <div class=sw><svg width=64 height=64 viewBox="0 0 24 24" fill=none stroke="{c['rodape']}" stroke-width=1.6 stroke-linecap=round stroke-linejoin=round><path d="M5 12h14M13 6l6 6-6 6"/></svg>Deslize pra ver</div></div>"""
 with sync_playwright() as p:
     b = p.chromium.launch(); g = b.new_page(viewport={"width":1080,"height":1350}); f = H/"_tmp.html"
-    for n in [x for x in sys.argv[1:] if x != "--v2"] or CAPAS:
+    for n in [x for x in sys.argv[1:] if x != "--v2"] or [k for k in CAPAS if "/" not in k]:
         f.write_text(html(CAPAS[n])); g.goto(f.resolve().as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(300)
         g.screenshot(path=str((H/"v2" if V2 else H)/f"{n}.png"))
     b.close()

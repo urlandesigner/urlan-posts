@@ -8,3 +8,7 @@ Estrutura fixa, fundo livre. Gerar: `python3 capa.py [nome]`. Fundos: Higgsfield
 
 ## v2 (24/12/2026)
 `python3 capa.py --v2`: título 176px peso 640 (era 210px/800), manuscrito 72px, mais textura. Mesmos fundos. Originais mantidas nesta pasta a pedido do Urlan; não apagar.
+
+## v3 (24/12/2026): imagens novas, texto da primeira versão
+`python3 capa.py v3/<nome>`. Urlan prefere o texto original (210px/800), não o da v2. Fundos: 2 créditos cada.
+- papagaio 7d0b259a-f201-4179-aa9c-edb5aaa00c01, astronauta 41352fa9-c778-4cf8-a4fb-668e75d99d08, olho 092211ef-4a61-444d-99c5-8a426db7473a, busto d07222e1-2ab8-4c3e-9966-ac2b7ff86540, tinta 93cc3b1d-ec62-40fd-acdc-9bba926286e0
