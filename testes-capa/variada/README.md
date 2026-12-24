@@ -21,3 +21,7 @@ Correção do Urlan: a referência (@craftwork.design) quase nunca usa foto crua
 Padrões da referência vistos de perto: cor por elemento (não um filtro só), efeito só em parte da imagem, contorno colorido com preto puro, forma abstrata com textura, interface como imagem. Não copiar composição de capa deles.
 `python3 cenas.py` (nuvens, mar, couro, escritorio) e `python3 interface.py`; depois `python3 capa.py v5/<nome>`.
 Só `bruto-escritorio.png` é gerado (job 7502ca54-cae3-4db2-bfb6-9ab329a2a181, 2 créditos); o resto é código.
+
+## v6 (24/12/2026): sem imagem, a pedido do Urlan
+Só cor, forma, degradê e textura (a referência faz isso em várias capas). Sem crédito.
+`python3 abstratas.py` (barras, aneis, bolas, aura, relevo, arcos) e `python3 capa.py v6/<nome>`.

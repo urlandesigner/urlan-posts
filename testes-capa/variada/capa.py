@@ -55,6 +55,14 @@ CAPAS.update({   # v5: cenas de cenas.py e interface
     veu="linear-gradient(180deg,rgba(30,4,14,0) 74%,rgba(30,4,14,.8) 100%)"),
  "v5/widgets": dict(bg="v5/bg-interface.png", a="Ideias de", t="Widgets", b="pra designer freelancer", titulo="#fff", mao="#FFE25A", rodape="#fff"),
 })
+CAPAS.update({   # v6: sem imagem, fundos de abstratas.py
+ "v6/barras": dict(bg="v6/bg-barras.png", a="A IA te deixou", t="Mais<br>rápido", b="e o dia não encurtou", titulo="#fff", mao="#F6FFC4", rodape="#fff"),
+ "v6/aneis": dict(bg="v6/bg-aneis.png", a="Peça em uma frase", t="Seu<br>widget", b="no Claude", titulo="#fff", mao="#BFE4FF", rodape="#fff"),
+ "v6/bolas": dict(bg="v6/bg-bolas.png", a="5 duplas novas", t="Color<br>combos", b="Parte 4", titulo="#1B0F12", mao="#1B0F12", rodape="#1B0F12", sombra="none"),
+ "v6/aura": dict(bg="v6/bg-aura.png", a="Ele substitui gente?", t="Usuário<br>sintético", b="Estudo da NN/g", titulo="#fff", mao="#FFF0A0", rodape="#fff"),
+ "v6/relevo": dict(bg="v6/bg-relevo.png", a="Bombando", t="Repos do<br>GitHub", b="Parte 4", titulo="#fff", mao="#B6FF2E", rodape="#fff"),
+ "v6/arcos": dict(bg="v6/bg-arcos.png", a="Onde buscar", t="Telas<br>reais", b="além do Dribbble", titulo="#F7E7C6", mao="#FFC53A", rodape="#F7E7C6", sombra="none"),
+})
 V2 = "--v2" in sys.argv
 if V2:
     CAPAS["freelancer"].update(textura="led", cel=8, forca=.24)
