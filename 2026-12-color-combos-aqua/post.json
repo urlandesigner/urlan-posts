@@ -75,8 +75,13 @@
     "https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/",
     "https://pantonecolors.net/pantone-color-of-the-year/"
   ],
-  "note": "Páginas da Pantone lidas só pelo resultado de busca (o site bloqueou a leitura direta). HEX #85CED1 é aproximado, de fonte de terceiros (pantonecolors.net e Vistaprint). Slides 02-07: python3 template/combos.py 2026-12-color-combos-aqua. Capa: falta gerar o fundo.",
+  "note": "Páginas da Pantone lidas só pelo resultado de busca (o site bloqueou a leitura direta). HEX #85CED1 é aproximado, de fonte de terceiros (pantonecolors.net e Vistaprint). Slides 02-07: python3 template/combos.py 2026-12-color-combos-aqua. Capa: renderizar testes-capa/serie/capa-aqua-splash.html (1080x1350) em slide-01.png.",
   "mlabs": {
     "status": "nao_criado"
+  },
+  "cover_override": {
+    "style": "serie",
+    "source": "testes-capa/serie/capa-aqua-splash.html",
+    "nota": "Fundo bg-aqua-splash.png, Higgsfield nano_banana_pro, job ffd8a10d-d36f-4cc2-8770-fa4b5e42910f, 2 créditos."
   }
 }
