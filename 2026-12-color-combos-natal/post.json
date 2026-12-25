@@ -70,7 +70,7 @@
     "Mulled wine/Champagne": 8.83
   },
   "sources": [],
-  "note": "Combinações autorais, sem alegação factual. Slides 02-07: python3 template/combos.py 2026-12-color-combos-natal. Capa: testes-capa/variada (natal.py + capa.py natal/azulejos ou natal/noite); slide-01 provisório = azulejos, Urlan escolhe.",
+  "note": "Combinações autorais, sem alegação factual. Slides 02-07: python3 template/combos.py 2026-12-color-combos-natal. Capa: testes-capa/variada (natal.py + capa.py natal/azulejos ou natal/noite); slide-01 = azulejos, escolhida pelo Urlan.",
   "cover_override": {
     "style": "variada",
     "opcoes": [
@@ -79,6 +79,10 @@
     ]
   },
   "mlabs": {
-    "status": "nao_criado"
+    "id": "ext_Mzc2MjMxMTQx.tpfTGrijPNoWdVwuG0JFEi",
+    "status": "agendado",
+    "publicacao": "2026-12-25T14:00:00-03:00",
+    "link": "https://publish.mlabs.io/schedule/376231141/edit",
+    "commit_midia": "10f242adc7bb216c480f757554422fdf646f490b"
   }
 }
