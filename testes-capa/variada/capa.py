@@ -63,6 +63,10 @@ CAPAS.update({   # v6: sem imagem, fundos de abstratas.py
  "v6/relevo": dict(bg="v6/bg-relevo.png", a="Bombando", t="Repos do<br>GitHub", b="Parte 4", titulo="#fff", mao="#B6FF2E", rodape="#fff"),
  "v6/arcos": dict(bg="v6/bg-arcos.png", a="Onde buscar", t="Telas<br>reais", b="além do Dribbble", titulo="#F7E7C6", mao="#FFC53A", rodape="#F7E7C6", sombra="none"),
 })
+CAPAS.update({   # Natal 2026, fundos de natal.py
+ "natal/azulejos": dict(bg="natal/bg-azulejos.png", a="Color combos de", t="Natal", b="5 duplas pra usar", titulo="#F6EBD6", mao="#F4B63F", rodape="#F6EBD6", sombra="none"),
+ "natal/noite": dict(bg="natal/bg-noite.png", a="Color combos de", t="Natal", b="5 duplas pra usar", titulo="#fff", mao="#FFF3D6", rodape="#7A0C2E", sombra="0 3px 18px rgba(60,2,20,.85)"),
+})
 V2 = "--v2" in sys.argv
 if V2:
     CAPAS["freelancer"].update(textura="led", cel=8, forca=.24)
