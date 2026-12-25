@@ -8,28 +8,28 @@
         "#0C3B2A"
       ],
       "light": [
-        "Snow",
-        "#F4F1E8"
-      ]
-    },
-    {
-      "dark": [
-        "Cranberry",
-        "#7A0C1F"
-      ],
-      "light": [
-        "Blush",
-        "#FFC9CF"
-      ]
-    },
-    {
-      "dark": [
-        "Silent night",
-        "#0E1B45"
-      ],
-      "light": [
         "Gold star",
         "#F5C451"
+      ]
+    },
+    {
+      "dark": [
+        "Santa red",
+        "#B3122A"
+      ],
+      "light": [
+        "Snow",
+        "#FFF4E3"
+      ]
+    },
+    {
+      "dark": [
+        "Holly",
+        "#062B1E"
+      ],
+      "light": [
+        "Berry",
+        "#FF5A4F"
       ]
     },
     {
@@ -38,18 +38,18 @@
         "#4A2412"
       ],
       "light": [
-        "Mint candy",
-        "#B8F0D0"
+        "Icing",
+        "#FFE9CF"
       ]
     },
     {
       "dark": [
         "Mulled wine",
-        "#3D0A1E"
+        "#5A0A1E"
       ],
       "light": [
-        "Candy coral",
-        "#FF7A6B"
+        "Champagne",
+        "#E9C98F"
       ]
     }
   ],
@@ -61,13 +61,13 @@
       "projeto"
     ]
   },
-  "caption": "Cinco duplas de cores com clima de Natal, pra usar em post, convite, landing page ou onde mais você precisar.\n\nFui além do verde com vermelho: tem noite com dourado, biscoito com menta e vinho com coral. Todas passam no teste de contraste pra texto, então dá pra usar uma como fundo e a outra como letra.\n\nSalva pra usar no seu próximo projeto. E feliz Natal!\n\n#natal #colorpalette #paletadecores #uidesign #productdesign",
+  "caption": "Cinco duplas de cores de Natal, pra usar em post, convite, landing page ou onde mais você precisar.\n\nTem pinheiro com dourado, vermelho com neve, o verde e vermelho clássico, biscoito com glacê e vinho com champanhe. Todas passam no teste de contraste pra texto, então dá pra usar uma como fundo e a outra como letra.\n\nSalva pra usar no seu próximo projeto. E feliz Natal!\n\n#natal #colorpalette #paletadecores #uidesign #productdesign",
   "contrast": {
-    "Pine/Snow": 11.1,
-    "Cranberry/Blush": 7.64,
-    "Silent night/Gold star": 10.22,
-    "Gingerbread/Mint candy": 10.57,
-    "Mulled wine/Candy coral": 6.54
+    "Pine/Gold star": 7.7,
+    "Santa red/Snow": 6.36,
+    "Holly/Berry": 4.98,
+    "Gingerbread/Icing": 11.47,
+    "Mulled wine/Champagne": 8.83
   },
   "sources": [],
   "note": "Combinações autorais, sem alegação factual. Slides 02-07: python3 template/combos.py 2026-12-color-combos-natal. Capa: testes-capa/variada (natal.py + capa.py natal/azulejos ou natal/noite); slide-01 provisório = azulejos, Urlan escolhe.",
