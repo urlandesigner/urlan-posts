@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:G;src:url('../../template/fonts/google-sans-flex-latin-full-normal.woff2');font-weight:1 1000}
+@font-face{font-family:C;src:url('../../testes-capa/serie/caveat-latin-700-normal.woff2');font-weight:700}
+*{box-sizing:border-box;margin:0}html,body{background:#000}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:G;color:#1B1030}
+.sc{position:absolute;inset:0;visibility:hidden}.dots{position:absolute;inset:-60px;background-image:radial-gradient(circle at 20px 20px,rgba(0,0,0,.17) 3.4px,transparent 4px);background-size:40px 40px}
+.h{position:absolute;left:80px;right:80px;top:300px;text-align:center;font-weight:800;font-size:124px;line-height:.98;letter-spacing:-5px}
+.m{font:700 84px/1 C;letter-spacing:0}
+.w{color:#fff}
+#card,#card2{position:absolute;left:150px;top:850px;width:780px;height:560px;border-radius:64px;padding:56px;color:#fff;background:linear-gradient(140deg,#7B5CFF,#FF5C9E 60%,#FFB46B);box-shadow:0 60px 110px rgba(60,0,60,.38)}
+.av{width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#FFE3C9 0 24%,transparent 25%),radial-gradient(circle at 50% 105%,#FFE3C9 0 44%,transparent 45%),#3A1D8C;border:5px solid rgba(255,255,255,.8);flex:none}
+.rw{display:flex;gap:30px;align-items:center;height:120px}.nm{font-weight:700;font-size:52px;line-height:1.02;white-space:nowrap}.rl{font-size:30px;opacity:.85}
+.vl{font-weight:800;font-size:140px;letter-spacing:-6px;margin-top:44px;white-space:nowrap;line-height:1}
+.bt{position:absolute;left:56px;bottom:56px;height:98px;padding:0 52px;border-radius:99px;background:#fff;color:#5A2FD0;font-weight:700;font-size:38px;display:flex;align-items:center;white-space:nowrap}
+.n{position:absolute;left:80px;top:236px;font-weight:800;font-size:200px;line-height:.8;letter-spacing:-8px;color:rgba(255,255,255,.55)}
+.t{position:absolute;left:80px;right:60px;top:420px;color:#fff;font-weight:800;font-size:176px;line-height:.95;letter-spacing:-8px;white-space:nowrap}
+.d{position:absolute;left:84px;right:80px;top:622px;color:#fff;font:700 82px/1 C}
+.bx{position:absolute;left:80px;width:920px;top:790px;height:720px;border-radius:56px;background:#fff;overflow:hidden;box-shadow:0 50px 90px rgba(0,0,0,.28)}
+.ph{position:absolute;width:250px;height:430px;border-radius:38px;padding:24px 20px}.ph i{display:block;border-radius:12px;margin-bottom:14px}
+.ft{position:absolute;left:0;right:0;top:1534px;text-align:center;font-size:26px;opacity:.75}
+</style></head><body><div id="st">
+<div class="sc" id="s1" style="background:#FFC72E"><div class="dots"></div><div class="h">Pare de buscar tela no Dribbble</div>
+ <div class="m" id="s1m" style="position:absolute;left:0;right:0;top:710px;text-align:center;color:#C2185B">se for pra produto</div>
+ <div id="card"><div class="rw"><div class="av"></div><div><div class="nm">Ana Lima</div><div class="rl">Plano Pro</div></div></div><div class="vl">R$ 99</div><div class="bt">Pagar</div></div></div>
+<div class="sc" id="s2" style="background:#FF4B36"><div class="dots"></div><div class="h w">Com dado real, ela quebra</div>
+ <div id="card2"><div class="rw"><div class="av"></div><div><div class="nm" id="nm">Ana Lima</div><div class="rl">Plano Pro</div></div></div><div class="vl" id="vl">R$ 99</div><div class="bt" id="bt">Pagar</div></div></div>
+<div class="sc" id="s3" style="background:#1F5BFF"><div class="dots"></div><div class="n">1</div><div class="t">Mobbin</div><div class="d">telas de apps que já estão no ar</div><div class="bx" id="b3"></div><div class="ft w">Telas ilustrativas</div></div>
+<div class="sc" id="s4" style="background:#00936B"><div class="dots"></div><div class="n">2</div><div class="t">Page Flows</div><div class="d">o caminho inteiro, em vídeo</div><div class="bx" style="background:#0C2A22" id="b4"></div><div class="ft w">Telas ilustrativas</div></div>
+<div class="sc" id="s5" style="background:#E5347F"><div class="dots"></div><div class="n">3</div><div class="t">Refero</div><div class="d">busca por tipo de página</div><div class="bx" id="b5"></div><div class="ft w">Telas ilustrativas</div></div>
+<div class="sc" id="s6" style="background:#FFC72E"><div class="dots"></div><div class="h" style="top:560px">Manda pra quem só salva Dribbble</div><div class="m" id="s6m" style="position:absolute;left:0;right:0;top:985px;text-align:center;color:#C2185B">e salva pra você também</div>
+ <svg id="av" style="position:absolute;left:390px;top:1150px" width="300" height="260" viewBox="0 0 300 260"><path d="M12 122L288 14 206 246 132 164z" fill="#1F5BFF"/><path d="M132 164L288 14 160 188 146 238z" fill="#1238B0"/></svg></div>
+</div><script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),out=x=>1-Math.pow(1-cl(x),3),sp=x=>x<=0?0:x>=1?1:1-Math.exp(-6.5*x)*Math.cos(9*x);
+const C=['#FFD8C2','#D9E5FF','#D5F4E6','#FFE9A8','#F6D3E6','#E3DBFF'],K=['#FF6B3D','#1F5BFF','#00936B','#E0A100','#E5347F','#6B45E0'];
+function phone(k,x,y){const c=C[k%6],d=K[k%6],v=k%4;const f=(w,h,b)=>`<i style="width:${w}%;height:${h}px;background:${b}"></i>`;
+ return `<div class="ph" style="left:${x}px;top:${y}px;background:${c}">`+[f(60,18,d)+f(100,150,'#fff')+f(80,16,'#fff')+f(55,16,'#fff')+f(100,54,d),f(45,18,d)+f(100,66,'#fff')+f(100,66,'#fff')+f(100,66,'#fff')+f(100,66,'#fff'),f(100,120,d)+f(70,18,'#fff')+f(100,16,'#fff')+f(100,44,'#fff')+f(100,54,d),f(50,18,d)+`<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">${('<i style="height:92px;background:#fff;margin:0"></i>').repeat(4)}</div><i style="height:14px"></i>`+f(100,54,d)][v]+'</div>'}
+let g='';for(let c=0;c<3;c++)for(let r=0;r<5;r++)g+=phone(c*2+r*3+(r%2),0,r*452);
+$('b3').innerHTML=[0,1,2].map(c=>`<div class="col" style="position:absolute;left:${42+c*293}px;top:0;width:250px">${[0,1,2,3,4].map(r=>phone(c*2+r*3+(r%2),0,r*452)).join('')}</div>`).join('');
+$('b4').innerHTML=[0,1,2].map(i=>`<div class="st" style="position:absolute;left:${48+i*288}px;top:70px;width:250px;height:430px">${phone(i*2+1,0,0)}</div>`).join('')+`<div style="position:absolute;left:60px;right:60px;top:566px;height:14px;border-radius:9px;background:rgba(255,255,255,.2)"><div id="pg" style="height:14px;border-radius:9px;background:#7CF0B0"></div></div><div style="position:absolute;left:60px;right:60px;top:606px;display:flex;justify-content:space-between;color:#fff;font-weight:600;font-size:34px"><span>Cadastro</span><span>Compra</span><span>Upgrade</span></div><svg id="cu" style="position:absolute" width="70" height="76" viewBox="0 0 62 66"><path d="M6 4l48 22-21 8-9 22z" fill="#FFC72E" stroke="#fff" stroke-width="5" stroke-linejoin="round"/></svg>`;
+$('b5').innerHTML=`<div style="margin:44px 44px 0;height:112px;border-radius:99px;border:5px solid #E5347F;display:flex;align-items:center;gap:22px;padding:0 38px;font-size:44px;font-weight:600"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#E5347F" stroke-width="3" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L21 21"/></svg><span id="q"></span></div>`+[0,1,2].map(i=>`<div class="rs" style="position:absolute;left:${44+i*284}px;top:206px;width:264px;height:450px;border-radius:30px;background:${C[i+1]};padding:30px 24px"><div style="font-weight:700;font-size:30px;color:${K[i+1]}">${['Básico','Pro','Time'][i]}</div><div style="font-weight:800;font-size:62px;letter-spacing:-2px;margin:10px 0 22px">${['R$ 0','R$ 49','R$ 99'][i]}</div>${'<div style="height:18px;border-radius:9px;background:#fff;margin-bottom:18px"></div>'.repeat(4)}<div style="height:64px;border-radius:18px;background:${K[i+1]};margin-top:34px"></div></div>`).join('');
+const T=[[0,2.6,'s1'],[2.6,5.5,'s2'],[5.5,7.9,'s3'],[7.9,10.3,'s4'],[10.3,12.7,'s5'],[12.7,15.01,'s6']],DUR=15;
+function seek(t){for(const[a,b,i]of T){const s=$(i),on=t>=a&&t<b;s.style.visibility=on?'visible':'hidden';if(on)F[i](t-a);}
+ document.querySelectorAll('.dots').forEach(d=>d.style.transform=`translate(${-(t*18)%40}px,${-(t*18)%40}px)`)}
+const pop=(e,x,b='')=>{e.style.transform=b+` scale(${.86+.14*sp(x/.5)})`};
+const F={
+s1(t){$('card').style.transform=`rotate(${-4+1.6*Math.sin(t*2.2)}deg) translateY(${10*Math.sin(t*2.6)}px)`;const m=$('s1m');m.style.opacity=cl((t-.7)/.12);pop(m,t-.7)},
+s2(t){const k=cl((t-.55)/.55),n='Maria Aparecida dos Santos',v='R$ 12.490,90',c='Confirmar pagamento parcelado';
+ const ty=(a,b)=>k<=0?a:b.slice(0,Math.max(4,Math.ceil(b.length*k)));$('nm').textContent=ty('Ana Lima',n);$('vl').textContent=ty('R$ 99',v);$('bt').textContent=ty('Pagar',c);
+ const sh=t>.55&&t<1.35?Math.sin(t*70)*9*(1.35-t)/.8:0;$('card2').style.transform=`rotate(${-4+4*out((t-.5)/.5)+sh*.25}deg) translateX(${sh}px)`;
+ const f=out((t-1.05)/.4);$('bt').style.transform=`translateY(${f*46}px) rotate(${f*5}deg)`;$('vl').style.transform=`translateY(${-f*34}px)`},
+s3(t){list('s3',t);document.querySelectorAll('.col').forEach((c,i)=>c.style.transform=`translateY(${[-60,-330,-150][i]-(i==1?-1:1)*t*120}px)`)},
+s4(t){list('s4',t);const p=cl((t-.25)/1.9);$('pg').style.width=p*100+'%';document.querySelectorAll('.st').forEach((e,i)=>{const o=cl((p-i*.33+.06)/.08);e.style.opacity=.28+.72*o;e.style.transform=`scale(${.94+.06*o})`});$('cu').style.left=130+p*600+'px';$('cu').style.top=400+20*Math.sin(p*9)+'px'},
+s5(t){list('s5',t);const q='página de preços';$('q').textContent=q.slice(0,Math.floor(cl((t-.12)/.65)*q.length));document.querySelectorAll('.rs').forEach((e,i)=>{const x=(t-.75-i*.12);e.style.opacity=cl(x/.1);e.style.transform=`translateY(${70*(1-sp(x/.5))}px)`})},
+s6(t){const m=$('s6m');m.style.opacity=cl((t-.45)/.12);pop(m,t-.45);const x=out(t/.6);$('av').style.transform=`translate(${-260*(1-x)}px,${200*(1-x)+12*Math.sin(t*4)}px) rotate(${-6+4*Math.sin(t*3)}deg)`}};
+function list(i,t){const s=$(i);s.querySelector('.t').style.transform=`translateX(${-70*(1-out(t/.28))}px)`;const d=s.querySelector('.d');d.style.opacity=cl((t-.12)/.12);s.querySelector('.bx').style.transform=`translateY(${110*(1-sp(t/.5))}px)`}
+document.fonts.ready.then(()=>Promise.all([document.fonts.load('800 100px G'),document.fonts.load('700 80px C')])).then(()=>{seek(0);window.ready=true});
+</script></body></html>
