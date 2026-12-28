@@ -17,15 +17,15 @@
       "note": "Fonte: Lyssna, nov 2026, 100 designers"
     },
     {
-      "text": "**Avisar que usou IA** perdeu força.",
-      "sub": "Parte da queda é porque a lista ganhou opções novas.",
+      "text": "**Avisar que usou IA** perdeu votos.",
+      "sub": "A lista ganhou opções novas, e os votos se espalharam.",
       "mockup": "mockups/queda.html",
       "mockup_top": 600,
       "note": "Fonte: Lyssna, nov 2026, 100 designers"
     },
     {
       "text": "**91%** dizem que o trabalho mudou.",
-      "sub": "E quase todo mundo assumiu pelo menos uma tarefa nova.",
+      "sub": "E 95% assumiram pelo menos uma tarefa nova.",
       "mockup": "mockups/papel.html",
       "mockup_top": 600,
       "note": "Fonte: Lyssna, nov 2026, 100 designers"
@@ -35,11 +35,11 @@
       "sub": "A pergunta era sobre trabalho feito com IA, antes de ir pro ar.",
       "mockup": "mockups/testes.html",
       "mockup_top": 600,
-      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+      "note": "Fonte: Lyssna, nov 2026, 100 designers. Soma 97% na fonte"
     },
     {
-      "text": "Metade tá **pessimista** com o futuro.",
-      "sub": "E só um terço se diz otimista com a própria função.",
+      "text": "Metade tá **pessimista** com a própria função.",
+      "sub": "Pensando no futuro dela. Os otimistas são 35%.",
       "mockup": "mockups/futuro.html",
       "mockup_top": 600,
       "note": "Fonte: Lyssna, nov 2026, 100 designers"
@@ -51,7 +51,7 @@
       "com **2027**?"
     ]
   },
-  "caption": "A Lyssna perguntou pra 100 designers de UX, UI e produto o que esperar de 2027. Agentes de IA ficaram em primeiro, com 74% das escolhas.\n\nO dado que mais me chamou atenção é outro: só 19% sempre testam com usuário o que foi feito com IA antes de lançar. É a parte do trabalho que nenhuma ferramenta faz por você.\n\nA amostra é pequena e a Lyssna vende ferramenta de pesquisa, então leia como sinal, não como regra.\n\nVocê tá otimista com 2027? Comenta aí.\n\n#uxdesign #productdesign #inteligenciaartificial #designdeproduto #tendencias",
+  "caption": "A Lyssna perguntou pra 100 designers o que esperar de 2027. Agentes de IA ficaram em primeiro, marcados por 74% das pessoas.\n\nO dado que mais me chamou atenção é outro: só 19% sempre testam com usuário o que foi feito com IA antes de lançar. Ou seja, muita coisa pode estar indo pro ar sem ninguém de fora ter usado.\n\nA amostra é pequena e a Lyssna vende ferramenta de pesquisa, então leia como sinal, não como regra.\n\nVocê tá otimista com 2027? Comenta aí.\n\n#uxdesign #productdesign #inteligenciaartificial #designdeproduto #tendencias",
   "sources": [
     "https://www.lyssna.com/blog/ux-design-trends/"
   ],
@@ -62,5 +62,6 @@
   },
   "mlabs": {
     "status": "nao_criado"
-  }
+  },
+  "fechamento_override": "slide-08.png: testes-capa/variada/fechamento.py v6/bg-aneis.png ... #060C5E #BFE4FF. Rodar DEPOIS do template/ilustrado.py, que sobrescreve o slide."
 }

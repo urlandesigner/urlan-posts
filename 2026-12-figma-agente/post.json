@@ -6,13 +6,15 @@
       "text": "Marca o agente num **comentário**.",
       "sub": "Escreve @Figma e ele aplica o feedback no arquivo.",
       "mockup": "mockups/comentario.html",
-      "mockup_top": 600
+      "mockup_top": 600,
+      "note": "Exemplo ilustrativo. Recurso chegando aos poucos"
     },
     {
       "text": "Ele **lembra** do que você decidiu.",
       "sub": "Guarda suas preferências entre conversas do mesmo arquivo.",
       "mockup": "mockups/memoria.html",
-      "mockup_top": 600
+      "mockup_top": 600,
+      "note": "Exemplo ilustrativo. Recurso chegando aos poucos"
     },
     {
       "text": "Os pedidos entram numa **fila**.",
@@ -22,9 +24,10 @@
     },
     {
       "text": "Dá pra mandar um **vídeo** de referência.",
-      "sub": "Pode ser uma gravação de tela. Ele entende o áudio também.",
+      "sub": "Pode ser uma gravação de tela ou uma animação de exemplo.",
       "mockup": "mockups/video.html",
-      "mockup_top": 600
+      "mockup_top": 600,
+      "note": "Exemplo ilustrativo. Recurso chegando aos poucos"
     },
     {
       "text": "Ele **liga as telas** e aplica vidro.",
@@ -33,7 +36,7 @@
       "mockup_top": 600
     },
     {
-      "text": "Nem tudo já chegou pra **você**.",
+      "text": "Nem tudo chegou pra **todo mundo**.",
       "sub": "Cinco das nove novidades estão sendo liberadas aos poucos.",
       "mockup": "mockups/quando.html",
       "mockup_top": 600,
@@ -46,17 +49,18 @@
       "testaria **primeiro**?"
     ]
   },
-  "caption": "O Figma anunciou nove novidades pro agente de IA que trabalha dentro do arquivo, em 15 de dezembro.\n\nA que mais muda a rotina de time é o comentário: em vez de anotar o feedback pra depois, dá pra pedir a mudança ali mesmo. Só vale combinar antes quem pode acionar, porque o agente usa os créditos de IA do plano.\n\nParte dos recursos ainda tá chegando aos poucos. As telas dos slides são exemplos criados por mim.\n\nQual você testaria primeiro? Comenta aí.\n\n#figma #productdesign #uidesign #inteligenciaartificial #designdeproduto",
+  "caption": "Em 15 de dezembro, o Figma anunciou nove novidades pro agente de IA que trabalha dentro do arquivo.\n\nA que mais muda a rotina de time é o comentário: em vez de anotar o feedback pra depois, dá pra pedir a mudança ali mesmo. Só vale combinar antes quem pode acionar, porque o agente usa os créditos de IA do plano.\n\nVale pra quem já tem acesso ao agente, e parte ainda tá chegando aos poucos. As telas são exemplos criados por mim.\n\nQual você testaria primeiro? Comenta aí.\n\n#figma #productdesign #uidesign #inteligenciaartificial #designdeproduto",
   "sources": [
     "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
     "https://www.figma.com/release-notes/"
   ],
-  "note": "Post oficial de 15/12/2026. Disponível já: fila, protótipo, Glass, trazer skills. Em liberação: vídeo, @Figma, memória, achar skills e plugins, modelo e esforço. Reconferir antes de publicar.",
+  "note": "Post oficial de 15/12/2026. Disponível já: fila, protótipo, Glass, trazer skills. Em liberação: vídeo, @Figma, memória, achar skills e plugins, modelo e esforço. Áudio em vídeo: fórum diz que entende, notas de versão dizem que não; por isso ficou fora. Reconferir antes de publicar.",
   "cover_override": {
     "style": "variada",
     "source": "testes-capa/variada/capa.py semana/figma"
   },
   "mlabs": {
     "status": "nao_criado"
-  }
+  },
+  "fechamento_override": "slide-08.png: testes-capa/variada/fechamento.py semana/bg-canvas-escuro.png ... #1B1030 #FFD23F ... 0.12. Rodar DEPOIS do template/ilustrado.py, que sobrescreve o slide."
 }

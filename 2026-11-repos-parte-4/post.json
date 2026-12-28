@@ -23,7 +23,7 @@
     {
       "name": "Solid Glass",
       "ref": "deeplethe/solid-glass",
-      "stat": "Criado em 12/10/2026",
+      "stat": "No ar desde 12/10/2026",
       "what": "Design system pra interfaces de IA, num só arquivo CSS que funciona com shadcn/ui.",
       "why": "Já traz componentes de interface de agente, como campo de mensagem, passos de ferramenta e anel de contexto.",
       "star": false
@@ -31,7 +31,7 @@
     {
       "name": "Craft",
       "ref": "diego3g/craft",
-      "stat": "Criado em 15/11/2026",
+      "stat": "No ar desde 15/11/2026",
       "what": "Skills que fazem o agente desenhar telas completas, com todos os estados, a partir do seu design system.",
       "why": "Funciona com Paper, pen.dev, Penpot, Figma ou HTML. No Figma, o autor ainda não testou em uso real.",
       "star": false
@@ -39,7 +39,7 @@
     {
       "name": "Open Artifacts",
       "ref": "JimLiu/open-artifact",
-      "stat": "Criado em 17/11/2026",
+      "stat": "No ar desde 17/11/2026",
       "what": "Deixa agentes de código criar slides, designs, planilhas e docs que você abre, edita e comenta num editor local.",
       "why": "Roda na sua máquina, sem conta. Slides saem em PDF, PPTX, HTML ou PNG.",
       "star": false
@@ -47,7 +47,7 @@
     {
       "name": "DS Workflow Kit",
       "ref": "masofon/design-system-workflow-kit",
-      "stat": "Criado em 12/10/2026",
+      "stat": "No ar desde 12/10/2026",
       "what": "Fluxo pro Claude Code organizar um design system, com um documento de referência por componente.",
       "why": "Só marca o componente do Figma como pronto depois das checagens. Ainda é uma versão inicial.",
       "star": false,
@@ -61,14 +61,14 @@
       "**fluxo**?"
     ]
   },
-  "caption": "Mais quatro repositórios do GitHub pra quem desenha produto, todos criados entre outubro e novembro de 2026.\n\nO Solid Glass é um design system pra interfaces de IA. O Craft ensina agentes a desenhar telas com todos os estados. O Open Artifacts abre slides e designs de agentes num editor local. O Design System Workflow Kit organiza componentes no Claude Code.\n\nSão projetos novos, então confira a licença e a maturidade antes de usar com cliente.\n\nQual entra no seu fluxo? Comenta aí.\n\n#github #productdesign #designsystem #inteligenciaartificial #designdeproduto",
+  "caption": "Mais quatro repositórios do GitHub pra quem desenha produto, todos no ar desde outubro ou novembro de 2026.\n\nO Solid Glass é um design system pra interfaces de IA. O Craft ensina agentes a desenhar telas com todos os estados. O Open Artifacts abre slides e designs de agentes num editor local. O Design System Workflow Kit organiza componentes no Claude Code.\n\nSão projetos novos, então confira a licença e a maturidade antes de usar com cliente.\n\nQual entra no seu fluxo? Comenta aí.\n\n#github #productdesign #designsystem #inteligenciaartificial #designdeproduto",
   "sources": [
     "https://github.com/deeplethe/solid-glass",
     "https://github.com/diego3g/craft",
     "https://github.com/JimLiu/open-artifact",
     "https://github.com/masofon/design-system-workflow-kit"
   ],
-  "note": "Textos conferidos nos READMEs em 28/12/2026: Craft suporta Paper, pen.dev, Figma, Penpot e HTML (adaptador do Figma não testado em uso real); open-artifact agora se chama Open Artifacts; Workflow Kit se declara early release. Datas de criação da API em 22/11/2026. Licenças: Solid Glass MIT, Open Artifacts Apache-2.0, Workflow Kit MIT.",
+  "note": "Textos conferidos nos READMEs em 28/12/2026: Craft suporta Paper, pen.dev, Figma, Penpot e HTML (adaptador do Figma não testado em uso real); open-artifact agora se chama Open Artifacts; Workflow Kit se declara early release. Datas conferidas pelo primeiro commit em 28/12/2026 (Open Artifacts continua o antigo baoyu-design). Últimos commits: Solid Glass 16/10, Workflow Kit 31/10, Craft 23/11, Open Artifacts 28/12. Licenças conferidas: Solid Glass e Craft MIT, Open Artifacts Apache-2.0, Workflow Kit MIT.",
   "cover_override": {
     "style": "variada",
     "source": "testes-capa/variada/capa.py semana/repos4"
