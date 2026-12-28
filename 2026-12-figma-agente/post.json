@@ -1,0 +1,62 @@
+{
+  "style": "ilustrado",
+  "tag": "IA NO DESIGN",
+  "slides": [
+    {
+      "text": "Marca o agente num **comentário**.",
+      "sub": "Escreve @Figma e ele aplica o feedback no arquivo.",
+      "mockup": "mockups/comentario.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Ele **lembra** do que você decidiu.",
+      "sub": "Guarda suas preferências entre conversas do mesmo arquivo.",
+      "mockup": "mockups/memoria.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Os pedidos entram numa **fila**.",
+      "sub": "Você manda o próximo enquanto ele ainda trabalha no anterior.",
+      "mockup": "mockups/fila.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Dá pra mandar um **vídeo** de referência.",
+      "sub": "Pode ser uma gravação de tela. Ele entende o áudio também.",
+      "mockup": "mockups/video.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Ele **liga as telas** e aplica vidro.",
+      "sub": "Conecta o protótipo, ajusta a transição e regula o efeito Glass.",
+      "mockup": "mockups/prototipo.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Nem tudo já chegou pra **você**.",
+      "sub": "Cinco das nove novidades estão sendo liberadas aos poucos.",
+      "mockup": "mockups/quando.html",
+      "mockup_top": 600,
+      "note": "Conforme o anúncio do Figma, 15 dez 2026"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Qual você",
+      "testaria **primeiro**?"
+    ]
+  },
+  "caption": "O Figma anunciou nove novidades pro agente de IA que trabalha dentro do arquivo, em 15 de dezembro.\n\nA que mais muda a rotina de time é o comentário: em vez de anotar o feedback pra depois, dá pra pedir a mudança ali mesmo. Só vale combinar antes quem pode acionar, porque o agente usa os créditos de IA do plano.\n\nParte dos recursos ainda tá chegando aos poucos. As telas dos slides são exemplos criados por mim.\n\nQual você testaria primeiro? Comenta aí.\n\n#figma #productdesign #uidesign #inteligenciaartificial #designdeproduto",
+  "sources": [
+    "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
+    "https://www.figma.com/release-notes/"
+  ],
+  "note": "Post oficial de 15/12/2026. Disponível já: fila, protótipo, Glass, trazer skills. Em liberação: vídeo, @Figma, memória, achar skills e plugins, modelo e esforço. Reconferir antes de publicar.",
+  "cover_override": {
+    "style": "variada",
+    "source": "testes-capa/variada/capa.py semana/figma"
+  },
+  "mlabs": {
+    "status": "nao_criado"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "style": "ilustrado",
+  "tag": "IA NO DESIGN",
+  "slides": [
+    {
+      "text": "**Agentes de IA** lideram a lista de 2027.",
+      "sub": "74% apostam neles. No ano passado eram 60%.",
+      "mockup": "mockups/tendencias.html",
+      "mockup_top": 600,
+      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+    },
+    {
+      "text": "**47%** apostam em desenhar no código.",
+      "sub": "Em vez de desenhar a tela e entregar pra alguém programar.",
+      "mockup": "mockups/codigo.html",
+      "mockup_top": 600,
+      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+    },
+    {
+      "text": "**Avisar que usou IA** perdeu força.",
+      "sub": "Parte da queda é porque a lista ganhou opções novas.",
+      "mockup": "mockups/queda.html",
+      "mockup_top": 600,
+      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+    },
+    {
+      "text": "**91%** dizem que o trabalho mudou.",
+      "sub": "E quase todo mundo assumiu pelo menos uma tarefa nova.",
+      "mockup": "mockups/papel.html",
+      "mockup_top": 600,
+      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+    },
+    {
+      "text": "Só **19%** sempre testam com usuário.",
+      "sub": "A pergunta era sobre trabalho feito com IA, antes de ir pro ar.",
+      "mockup": "mockups/testes.html",
+      "mockup_top": 600,
+      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+    },
+    {
+      "text": "Metade tá **pessimista** com o futuro.",
+      "sub": "E só um terço se diz otimista com a própria função.",
+      "mockup": "mockups/futuro.html",
+      "mockup_top": 600,
+      "note": "Fonte: Lyssna, nov 2026, 100 designers"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Você tá otimista",
+      "com **2027**?"
+    ]
+  },
+  "caption": "A Lyssna perguntou pra 100 designers de UX, UI e produto o que esperar de 2027. Agentes de IA ficaram em primeiro, com 74% das escolhas.\n\nO dado que mais me chamou atenção é outro: só 19% sempre testam com usuário o que foi feito com IA antes de lançar. É a parte do trabalho que nenhuma ferramenta faz por você.\n\nA amostra é pequena e a Lyssna vende ferramenta de pesquisa, então leia como sinal, não como regra.\n\nVocê tá otimista com 2027? Comenta aí.\n\n#uxdesign #productdesign #inteligenciaartificial #designdeproduto #tendencias",
+  "sources": [
+    "https://www.lyssna.com/blog/ux-design-trends/"
+  ],
+  "note": "Pesquisa de novembro de 2026, publicada em 30/11/2026, n=100, painel da própria Lyssna. 'Raramente ou nunca' = 19%+6%. Comparação anual com pesquisa de dez/2025; três opções novas neste ano. Gráficos em mockups/. Capa e fechamento: testes-capa/variada.",
+  "cover_override": {
+    "style": "variada",
+    "source": "testes-capa/variada/capa.py semana/ux2027"
+  },
+  "mlabs": {
+    "status": "nao_criado"
+  }
+}

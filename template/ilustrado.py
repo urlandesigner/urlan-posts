@@ -25,7 +25,7 @@ def page(folder, s):
     if s.get("mockup"):
         inner = (folder / s["mockup"]).read_text()
         ui = (f'<div class="ui" style="position:absolute;left:96px;right:96px;top:{s.get("mockup_top", 640)}px">'
-              f'<div style="{CARD};padding:40px 44px">{inner}</div>{NOTE}</div>')
+              f'<div style="{CARD};padding:40px 44px">{inner}</div>{NOTE.replace("Exemplo ilustrativo", s.get("note", "Exemplo ilustrativo"))}</div>')
     return html[: html.rfind("</div>")] + ui + "</div>"
 
 
