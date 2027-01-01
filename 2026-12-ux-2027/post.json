@@ -61,7 +61,9 @@
     "source": "testes-capa/variada/capa.py semana/ux2027"
   },
   "mlabs": {
-    "status": "nao_criado"
+    "status": "publicado",
+    "id": "ext_Mzc2NTI5NDkw.NLOp6wq7he-D30FpZovxsv"
   },
-  "fechamento_override": "slide-08.png: testes-capa/variada/fechamento.py v6/bg-aneis.png ... #060C5E #BFE4FF. Rodar DEPOIS do template/ilustrado.py, que sobrescreve o slide."
+  "fechamento_override": "slide-08.png: testes-capa/variada/fechamento.py v6/bg-aneis.png ... #060C5E #BFE4FF. Rodar DEPOIS do template/ilustrado.py, que sobrescreve o slide.",
+  "instagramUrl": "https://www.instagram.com/p/DhihIGtH0Jb/"
 }
