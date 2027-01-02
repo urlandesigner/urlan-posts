@@ -48,5 +48,16 @@ def arcos():
             s = (.70+.30*np.clip(d/L_, 0, 1)**1.6)[..., None]; fu = (1-.38*np.exp(-np.clip(d-L_, 0, None)/55))[..., None]; e = 1-.34*np.exp(-np.clip(d-L_*.45, 0, None)/38)[..., None]
             o[y0:y0+L_, x0:x0+L_] = (np.float32(bgr(b))*fu*(1-m)+np.float32(bgr(a))*s*e*m)*(1-m2)+np.float32(bgr(b))*(.8+.2*(d/L_/.45).clip(0, 1))[..., None]*m2
     return grao(f8(o), 30)
+def fenda():
+    """campo azul com fitas de luz curvas, para o Luminous Blue (jan/2027)"""
+    o = np.zeros((A, W, 3), np.float32); o[:] = bgr("#1B3F8D"); o *= (1.12-.55*np.clip(Y/A, 0, 1))[..., None]
+    for k, (base, amp, lar, pal) in enumerate([(130, 70, 105, ("#FF7A3D", "#FFD0E0")), (1058, 22, 54, ("#D4F53C", "#A8F0CF"))]):
+        cy = base+amp*np.sin(X/235+k*2.1)+(X-540)*(.045 if k else -.14); d = (Y-cy)/lar
+        m = np.clip((1-np.abs(d))*lar/2, 0, 1)*np.clip(1-np.abs(d), 0, 1)**.35; u = np.clip((d+1)/2, 0, 1)
+        sombra = np.exp(-np.clip(d-1, 0, None)/.55)*(d > 1)*.45; o *= (1-sombra)[..., None]
+        c = np.float32(bgr(pal[0]))*(1-u[..., None])+np.float32(bgr(pal[1]))*u[..., None]; c *= (.72+.34*np.clip(np.sin(u*np.pi), 0, 1)**.8)[..., None]
+        o = o*(1-m[..., None])+c*m[..., None]
+    o *= (1-.5*np.exp(-(((X-540)/260)**2+((Y-1255)/90)**2)**1.5))[..., None]
+    return grao(f8(o), 24)
 if __name__ == "__main__":
     for n in sys.argv[1:] or ["barras", "aneis", "bolas", "aura", "relevo", "arcos"]: cv2.imwrite(str(H/f"v6/bg-{n}.png"), globals()[n]())

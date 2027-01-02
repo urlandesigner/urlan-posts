@@ -1,0 +1,64 @@
+{
+  "style": "ilustrado",
+  "tag": "IA NO DESIGN",
+  "slides": [
+    {
+      "text": "**Impeccable** dá nota pra sua tela.",
+      "sub": "Revisa o que a IA fez e lista o que corrigir primeiro.",
+      "mockup": "mockups/1.html",
+      "mockup_top": 600,
+      "note": "Conforme o README de cada projeto, 2 jan 2027"
+    },
+    {
+      "text": "**Unslop** refaz a tela com cara de IA.",
+      "sub": "Procura os sinais mais comuns e redesenha em cima.",
+      "mockup": "mockups/2.html",
+      "mockup_top": 600,
+      "note": "Conforme o README de cada projeto, 2 jan 2027"
+    },
+    {
+      "text": "**Taste Skill** começa do briefing.",
+      "sub": "Serve pra site, portfólio e dashboard do zero.",
+      "mockup": "mockups/3.html",
+      "mockup_top": 600,
+      "note": "Conforme o README de cada projeto, 2 jan 2027"
+    },
+    {
+      "text": "**Emil Kowalski** cuida da animação.",
+      "sub": "Skills de interface de quem passou pela Linear e pela Vercel.",
+      "mockup": "mockups/4.html",
+      "mockup_top": 600,
+      "note": "Conforme o README de cada projeto, 2 jan 2027"
+    },
+    {
+      "text": "**Better Interface** revisa tudo.",
+      "sub": "Passa por sete áreas e junta num relatório só.",
+      "mockup": "mockups/5.html",
+      "mockup_top": 600,
+      "note": "Conforme o README de cada projeto, 2 jan 2027"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Qual você vai",
+      "**instalar** primeiro?"
+    ]
+  },
+  "caption": "Skill é um arquivo de instruções que você instala no Claude Code, no Codex e em outros agentes. A IA lê essas regras antes de mexer na sua tela.\n\nSem isso, ela tende a repetir o mesmo visual: degradê roxo, cartão dentro de cartão e a mesma fonte em tudo.\n\nAs cinco são gratuitas e abertas. Eu começaria por uma só, porque instalar várias pode misturar regras. Confira o código e a licença antes de usar com cliente.\n\nSalva pra instalar depois.\n\n#claudecode #inteligenciaartificial #uidesign #productdesign #designdeproduto",
+  "sources": [
+    "https://github.com/pbakaus/impeccable",
+    "https://github.com/heydamir/unslop",
+    "https://github.com/Leonxlnx/taste-skill",
+    "https://github.com/emilkowalski/skills",
+    "https://github.com/jakubkrehel/skills"
+  ],
+  "note": "READMEs e LICENSE lidos em 02/01/2027 via raw.githubusercontent.com. 'Eu começaria por uma só' é recomendação nossa.",
+  "cover_override": {
+    "style": "variada",
+    "source": "testes-capa/variada/capa.py jan/skills"
+  },
+  "mlabs": {
+    "status": "nao_criado"
+  },
+  "fechamento_override": "slide-07.png: fechamento.py v6/bg-aura.png ... Rodar DEPOIS do template, que sobrescreve o slide."
+}

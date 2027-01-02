@@ -1,0 +1,64 @@
+{
+  "style": "ilustrado",
+  "tag": "PRODUCT DESIGN",
+  "slides": [
+    {
+      "text": "Lorem ipsum **esconde** o problema.",
+      "sub": "Todo texto tem o tamanho ideal, então a tela parece pronta.",
+      "mockup": "mockups/1.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Teste com **nome comprido**.",
+      "sub": "Com Ana Lima funciona. Com a Maria Aparecida, não.",
+      "mockup": "mockups/2.html",
+      "mockup_top": 600
+    },
+    {
+      "text": "Teste com **preço alto**.",
+      "sub": "R$ 99 deixa espaço pro botão. R$ 12.490,90 empurra ele pra fora.",
+      "mockup": "mockups/3.html",
+      "mockup_top": 530
+    },
+    {
+      "text": "Teste com **nome de cidade**.",
+      "sub": "Rio cabe em qualquer título. Esse município do RJ, não.",
+      "mockup": "mockups/4.html",
+      "mockup_top": 590
+    },
+    {
+      "text": "Teste com **nada**.",
+      "sub": "No primeiro acesso, a lista começa vazia. Diga o que fazer.",
+      "mockup": "mockups/5.html",
+      "mockup_top": 530
+    },
+    {
+      "text": "**Copie** esses textos.",
+      "sub": "Cole nas suas telas antes de mostrar pro time.",
+      "mockup": "mockups/6.html",
+      "mockup_top": 490,
+      "note": "Dados de exemplo pra teste"
+    }
+  ],
+  "closing": {
+    "lines": [
+      "O que já",
+      "**quebrou** sua tela?"
+    ]
+  },
+  "caption": "Lorem ipsum deixa qualquer tela com cara de pronta. O problema aparece depois, quando entra o nome de uma pessoa, o preço de verdade ou uma lista sem nenhum item.\n\nAntes de mostrar uma tela pro time, eu trocaria o texto falso por esses cinco testes. Leva poucos minutos e costuma revelar o que precisa ser redesenhado.\n\nSe você usa IA pra criar tela, peça esses dados já no prompt.\n\nSalva pra usar na próxima tela e manda pra quem ainda entrega com lorem ipsum.\n\n#uxdesign #uidesign #productdesign #designdeproduto #figma",
+  "sources": [
+    "https://aiforui.dev/skills/break-ui",
+    "https://github.com/emilkowalski/skills",
+    "https://cidades.ibge.gov.br/brasil/rj/sao-jose-do-vale-do-rio-preto"
+  ],
+  "note": "Post de prática, recomendação nossa. A skill break-ui (Emil Kowalski) recomenda o mesmo tipo de teste: nomes longos, e-mails incomuns, listas vazias. Mockups são exemplos criados.",
+  "cover_override": {
+    "style": "variada",
+    "source": "testes-capa/variada/capa.py jan/lorem"
+  },
+  "mlabs": {
+    "status": "nao_criado"
+  },
+  "fechamento_override": "slide-08.png: fechamento.py v6/bg-barras.png ... Rodar DEPOIS do template, que sobrescreve o slide."
+}

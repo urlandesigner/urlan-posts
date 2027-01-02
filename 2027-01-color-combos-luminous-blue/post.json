@@ -1,0 +1,85 @@
+{
+  "style": "combos",
+  "gap": "#15131A",
+  "pairs": [
+    {
+      "dark": [
+        "Luminous Blue",
+        "#1B3F8D"
+      ],
+      "light": [
+        "Lime",
+        "#D4F53C"
+      ]
+    },
+    {
+      "dark": [
+        "Luminous Blue",
+        "#1B3F8D"
+      ],
+      "light": [
+        "Tangerine",
+        "#FFA552"
+      ]
+    },
+    {
+      "dark": [
+        "Luminous Blue",
+        "#1B3F8D"
+      ],
+      "light": [
+        "Bubblegum",
+        "#FFB3D1"
+      ]
+    },
+    {
+      "dark": [
+        "Luminous Blue",
+        "#1B3F8D"
+      ],
+      "light": [
+        "Butter",
+        "#FFF1B8"
+      ]
+    },
+    {
+      "dark": [
+        "Luminous Blue",
+        "#1B3F8D"
+      ],
+      "light": [
+        "Mint",
+        "#A8F0CF"
+      ]
+    }
+  ],
+  "closing": {
+    "lines": [
+      "Salve para",
+      "usar no seu",
+      "próximo",
+      "projeto"
+    ]
+  },
+  "contrast": {
+    "Lime": 7.9,
+    "Tangerine": 5.02,
+    "Bubblegum": 5.89,
+    "Butter": 8.65,
+    "Mint": 7.48
+  },
+  "caption": "2027 tem mais de uma cor do ano. A Pantone escolheu o Aqua Splash. A WGSN e a Coloro, que preveem tendência pra moda e produto, escolheram o Luminous Blue, um azul forte e saturado.\n\nMontei cinco duplas com ele. Todas passam no contraste mínimo pra texto, então dá pra usar uma cor de fundo e a outra na letra.\n\nAs combinações são sugestões minhas, e o HEX do azul é uma aproximação pra tela.\n\nQual dupla você usaria? Salva pra não perder.\n\n#colorpalette #luminousblue #uidesign #productdesign #tendencias",
+  "sources": [
+    "https://www.wgsn.com/en/blog/colour-year-2027-luminous-blue",
+    "https://yearlycolor.com/year/2027/wgsn-coloro",
+    "https://cannyworx.com/blog/colour-of-the-year-2027/"
+  ],
+  "note": "Oficial: Coloro 125-28-38, sem HEX publicado. #1B3F8D é aproximação de yearlycolor.com.",
+  "cover_override": {
+    "style": "variada",
+    "source": "testes-capa/variada/capa.py jan/azul"
+  },
+  "mlabs": {
+    "status": "nao_criado"
+  }
+}

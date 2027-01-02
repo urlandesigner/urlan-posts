@@ -72,6 +72,11 @@ CAPAS.update({   # semana de 28/12/2026
  "semana/repos4": dict(bg="v6/bg-relevo.png", a="Pra quem desenha", t="Repos do<br>GitHub", b="Parte 4", titulo="#fff", mao="#B6FF2E", rodape="#fff"),
  "semana/figma": dict(bg="semana/bg-agente.png", a="9 novidades no", t="Agente<br>do Figma", b="e quais já dá pra usar", titulo="#1B1030", mao="#1B1030", rodape="#1B1030", sombra="none"),
 })
+CAPAS.update({   # semana de 04/01/2027
+ "jan/lorem": dict(bg="v6/bg-barras.png", a="Pare de usar", t="Lorem<br>ipsum", b="5 textos pra testar sua tela", titulo="#fff", mao="#F6FFC4", rodape="#fff"),
+ "jan/skills": dict(bg="v6/bg-aura.png", a="5 skills pra tirar a", t="Cara<br>de IA", b="da sua tela", titulo="#fff", mao="#FFF0A0", rodape="#fff", sombra="0 3px 24px rgba(120,0,50,.45)"),
+ "jan/azul": dict(bg="v6/bg-fenda.png", a="Color combos com", t="Luminous<br>Blue", b="uma das cores de 2027", titulo="#fff", mao="#D4F53C", rodape="#fff"),
+})
 V2 = "--v2" in sys.argv
 if V2:
     CAPAS["freelancer"].update(textura="led", cel=8, forca=.24)
