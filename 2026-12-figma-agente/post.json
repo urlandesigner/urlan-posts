@@ -60,7 +60,9 @@
     "source": "testes-capa/variada/capa.py semana/figma"
   },
   "mlabs": {
-    "status": "nao_criado"
+    "status": "publicado",
+    "id": "ext_Mzc2NTMwNDYx.DmFJz4uNOKUlk3YWzbInJB"
   },
-  "fechamento_override": "slide-08.png: testes-capa/variada/fechamento.py semana/bg-canvas-escuro.png ... #1B1030 #FFD23F ... 0.12. Rodar DEPOIS do template/ilustrado.py, que sobrescreve o slide."
+  "fechamento_override": "slide-08.png: testes-capa/variada/fechamento.py semana/bg-canvas-escuro.png ... #1B1030 #FFD23F ... 0.12. Rodar DEPOIS do template/ilustrado.py, que sobrescreve o slide.",
+  "instagramUrl": "https://www.instagram.com/p/DhsTpozDeZx/"
 }
